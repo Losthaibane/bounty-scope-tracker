@@ -1,1542 +1,202 @@
 {
- "generated_at": "2026-11-30T19:00:26.827369+00:00",
+ "generated_at": "2026-12-02T02:08:37.252371+00:00",
  "changes": [
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-02T02:08:37.252371+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Coupang",
-   "handle": "coupang",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.got2b.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-edutagatis.ee",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-instantadhesives.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctitesolutions.be",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctitesolutions.it",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctitesolutions.rs",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctitethreadsealents.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-02T02:08:37.252371+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Northern.tech",
-   "handle": "northerntechhq",
+   "program": "Abercrombie & Fitch Bug Bounty",
+   "handle": "abercrombie_fitch_bbp",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "AWS VDP",
-   "handle": "aws_vdp",
-   "asset": "AWS Cloudfront",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "TransUnion LLC",
-   "handle": "transunion",
-   "asset": "affordability.transunion.co.uk",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "TransUnion LLC",
-   "handle": "transunion",
-   "asset": "boi.lv.dstr.transunion.co.uk",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-02T02:08:37.252371+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Anker",
-   "handle": "anker",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-02T02:08:37.252371+00:00",
+   "type": "scope_removed",
+   "platform": "yeswehack",
+   "program": "DECATHLON",
+   "handle": "decathlon",
+   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-02T02:08:37.252371+00:00",
+   "type": "scope_removed",
+   "platform": "yeswehack",
+   "program": "DECATHLON",
+   "handle": "decathlon",
+   "asset": "https://www.decathlon.(hu|ro|com.tr)/",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-02T02:08:37.252371+00:00",
+   "type": "scope_added",
+   "platform": "yeswehack",
+   "program": "DECATHLON",
+   "handle": "decathlon",
+   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/",
+   "asset_type": null,
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T02:08:37.252371+00:00",
    "type": "new_program",
-   "platform": "hackerone",
-   "program": "Fresenius",
-   "handle": "fresenius",
+   "platform": "yeswehack",
+   "program": "KOMOJU - Public Bug Bounty Program",
+   "handle": "komoju-public-bug-bounty-program",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-02T02:08:37.252371+00:00",
    "type": "new_program",
-   "platform": "hackerone",
-   "program": "Freshworks ",
-   "handle": "freshworks",
+   "platform": "intigriti",
+   "program": "NVIDIA Public Bug Bounty",
+   "handle": "nvidia/nvidiapublicbugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Superbet",
-   "handle": "superbet",
-   "asset": "*.luckydays.ca",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Superbet",
-   "handle": "superbet",
-   "asset": "*.luckydays.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Superbet",
-   "handle": "superbet",
-   "asset": "*.spinaway.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Divvy Homes",
-   "handle": "divvy-homes",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Allegion",
-   "handle": "allegion",
-   "asset": "9500IQ / 2800IQ Senior Swing Series Operators",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Epic Games",
-   "handle": "epicgames",
-   "asset": "All other Epic Games Assets",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Epic Games",
-   "handle": "epicgames",
-   "asset": "EpicGamesLauncher.exe    ",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Zebra VDP",
-   "handle": "zebra_vdp",
-   "asset": "tenant-api.ess2dlcorep.zebra.engineering.",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "TikTok",
-   "handle": "tiktok",
-   "asset": "academy-outbound-ads.tiktok.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "reservations.all-inclusive.marriott.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "nabssotest.decisionpoint3.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Equifax-vdp",
-   "handle": "equifax",
-   "asset": "pentest.decisionpoint3.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "phpBB",
-   "handle": "phpbb",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "BitMEX",
-   "handle": "bitmex",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/passwordless",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Brave Software",
-   "handle": "brave",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Algolia",
-   "handle": "algolia",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "ExpressionEngine",
-   "handle": "expressionengine",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
+   "date": "2026-12-01T19:08:01.636000+00:00",
+   "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
    "handle": "x",
-   "asset": "grok-build",
-   "asset_type": null
+   "asset": "Grok Bot Mobile",
+   "asset_type": "DOWNLOADABLE_EXECUTABLES",
+   "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
+   "date": "2026-12-01T19:07:13.612000+00:00",
+   "type": "scope_added",
    "platform": "hackerone",
-   "program": "Cloudflare Public Bug Bounty",
-   "handle": "cloudflare",
-   "asset": "https://php-rce.cloudflare.app/",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "GRW Trading FZE - Open Bug Bounty Program",
-   "handle": "grw-trading-fze-bug-bounty-program",
-   "asset": "https://*.dropxl.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "GRW Trading FZE - Open Bug Bounty Program",
-   "handle": "grw-trading-fze-bug-bounty-program",
-   "asset": "https://*.grwtrading.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "GRW Trading FZE - Open Bug Bounty Program",
-   "handle": "grw-trading-fze-bug-bounty-program",
-   "asset": "*.dropxl.com",
-   "asset_type": null,
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "Grok Bot Desktop",
+   "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-01T19:01:38.800000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "GRW Trading FZE - Open Bug Bounty Program",
-   "handle": "grw-trading-fze-bug-bounty-program",
-   "asset": "*.grwtrading.com",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "cursor.sh",
+   "asset_type": "URL",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "https://*.vidaxl.io",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "https://*.vidaxl.net",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "https://*.vidaxl.org",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "https://www.vidaxl.(at|be|bg|ch|co.uk.com|com.au|com.ua|com|cz|de|dk|ee|es|fi|fr|gr|ie|is|it|hr|hu|lt|lv|no|nl|pl|pt|ro|se|si|sk|uk|ae|ca|jp)",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-01T18:59:38.881000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "*.vidaxl.io",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "http://.cursor.com",
+   "asset_type": "URL",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-01T18:56:56.472000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "*.vidaxl.net",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "cursor.com",
+   "asset_type": "URL",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-01T18:48:42.499000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "*.vidaxl.org",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "All Other Assets",
+   "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-12-01T18:43:23.167000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "vidaXL Services - Open Bug Bounty Program",
-   "handle": "vidaxl-services-open-bug-bounty-program",
-   "asset": "www.vidaxl.(at|be|bg|ch|co.uk.com|com.au|com.ua|com|cz|de|dk|ee|es|fi|fr|gr|ie|is|it|hr|hu|lt|lv|no|nl|pl|pt|ro|se|si|sk|uk|ae|ca|jp)",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "Cursor Family",
+   "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "Telenor Sweden Public Bug Bounty Program",
-   "handle": "telenor-sweden-public-bug-bounty-program",
-   "asset": "*.api-app.telenor.se",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "Telenor Sweden Public Bug Bounty Program",
-   "handle": "telenor-sweden-public-bug-bounty-program",
-   "asset": "*.apis.telenor.se",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "Telenor Sweden Public Bug Bounty Program",
-   "handle": "telenor-sweden-public-bug-bounty-program",
-   "asset": "*.play.ownit.se",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "Telenor Sweden Public Bug Bounty Program",
-   "handle": "telenor-sweden-public-bug-bounty-program",
-   "asset": "*.stream.telenor.se",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "DANA Bug Bounty Program",
-   "handle": "dana-bug-bounty-program",
-   "asset": "mgs-gw.dana.id",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "DANA Bug Bounty Program",
-   "handle": "dana-bug-bounty-program",
-   "asset": "mgs-gw.m.dana.id",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "Infomaniak Bug Bounty program",
-   "handle": "infomaniak-bug-bounty-program",
-   "asset": "https://github.com/Infomaniak/android-infomaniak-meet",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "Infomaniak Bug Bounty program",
-   "handle": "infomaniak-bug-bounty-program",
-   "asset": "https://github.com/Infomaniak/desktop-kMeet",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "Infomaniak Bug Bounty program",
-   "handle": "infomaniak-bug-bounty-program",
-   "asset": "https://github.com/Infomaniak/ios-infomaniak-meet",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "Infomaniak Bug Bounty program",
-   "handle": "infomaniak-bug-bounty-program",
-   "asset": "s3.gva1.infomaniak.cloud",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "Infomaniak Bug Bounty program",
-   "handle": "infomaniak-bug-bounty-program",
-   "asset": "s3.gva2.infomaniak.cloud",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "yeswehack",
-   "program": "BoursoBank Bug Bounty Program",
-   "handle": "boursobank-bug-bounty-program",
+   "date": "2026-12-01T16:44:25+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Skoda Auto Bug Bounty Program",
+   "handle": "skodaauto/skodaautoprivatebugbountyprogram",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.account.roon.app",
+   "date": "2026-12-01T16:13:14.929000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "https://ebctest.cybersource.com/sps/v1/seller",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-01T07:49:52+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Dstny",
+   "handle": "dstny/dstnybugbounty",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.de.jbl.com",
+   "date": "2026-12-01T07:40:18+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Storebrand Responsible Disclosure",
+   "handle": "spp-storebrand/storebrand-rd",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.gotdrops.cloud",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.gotdrops.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.harmanaudio.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.harmankardon.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.in.jbl.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.jbl.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.jbl.com.br",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.jbl.nl",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.jbl.ru",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roon.app",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roondrops.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roonessentials.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roonessentials.net",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roonlabs.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.roonlabs.net",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.support.jbl.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.uk.harmanaudio.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "*.uk.jbl.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.bostonacoustics.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.bowerswilkins.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.classeaudio.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.definitivetechnology.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.denon.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.marantz.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.polkaudio.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://be.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://be.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://ch.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://ch.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://de.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://de.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://dk.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://dk.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://es.harmankardon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://fi.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://fi.harmankardon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://fi.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://fr.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://hu.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://in.harmankardon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://in.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://jp.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://jp.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://no.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://no.harmankardon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://no.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://pl.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://ro.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://se.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://uk.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://uk.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://us.marklevinson.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://uy.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.akg.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.at",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.com.au",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.com.br",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.com.mx",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.fr",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.in",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmanaudio.nl",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.at",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.be",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.ch",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.co.nz",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.co.uk",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.com.au",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.com.br",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.com.mx",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.de",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.dk",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.fr",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.nl",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.harmankardon.se",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.at",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.cl",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.co.nz",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.ar",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.au",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.br",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.co",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.gt",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.mx",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.com.pe",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.es",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.nl",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.pr",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.jbl.se",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "HARMAN International - Web Applications",
-   "handle": "harman-international-web-applications",
-   "asset": "https://www.lexicon.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "3DS OUTSCALE",
-   "handle": "outscale",
-   "asset": "https://osu.eu-west-2.outscale.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "3DS OUTSCALE",
-   "handle": "outscale",
-   "asset": "https://oos.eu-west-2.outscale.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "YesWeHack Dojo",
-   "handle": "dojo",
-   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-55",
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "YesWeHack Dojo",
-   "handle": "dojo",
-   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-56",
-   "asset_type": null,
+   "date": "2026-12-01T01:49:49.022000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
+   "asset": "Fable 5.2",
+   "asset_type": "AI_MODEL",
    "bounty": false
   },
   {
-   "date": "2026-11-30T19:00:26.827369+00:00",
+   "date": "2026-11-30T22:29:45+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "NVIDIA TensorRT-LLM",
-   "handle": "nvidia/nvidiatensorrt-llm",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Veriff Bug Bounty",
-   "handle": "veriff/veriffbugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Ninja Kiwi Games Bug Bounty program",
-   "handle": "ninjakiwigames/ninjakiwigames",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Flywire Vulnerability Disclose Program",
-   "handle": "flywire/flywirevulnerabilitydiscloseprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T19:00:26.827369+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Attentia VDP",
-   "handle": "attentia/attentiavdp",
+   "program": "Hex Vulnerability Disclosure Program",
+   "handle": "hex/hex",
    "asset": null,
    "asset_type": null
   },
@@ -1561,204 +221,6 @@
    "bounty": false
   },
   {
-   "date": "2026-11-30T16:55:20+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Axel Springer National Media & Tech",
-   "handle": "axelspringerse/nmt",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T14:46:29+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "UZ Leuven",
-   "handle": "uz leuven/uzleuven",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T14:13:50+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Skoda Auto Bug Bounty Program",
-   "handle": "skodaauto/skodaautoprivatebugbountyprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T13:07:51+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "ADAC Vulnerability Disclosure Program",
-   "handle": "adac/adacvulnerabilitydisclosureprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T11:20:38+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Rivian Bug Bounty",
-   "handle": "rivian/rivianbugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-30T06:31:27+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Kinepolis Group",
-   "handle": "kinepolis/website",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-27T16:29:29+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Nexuzhealth Web PACS",
-   "handle": "uz leuven/nexuzhealthwebpacs",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-27T13:16:21+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Adobe Public",
-   "handle": "adobe/adobepublic",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T17:02:12+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Personio",
-   "handle": "personio/personio",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:21:18+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "VTM GO",
-   "handle": "dpgm/vtmgo",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:20:11+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Tweakers",
-   "handle": "dpgm/tweakers",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:19:56+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Trouw",
-   "handle": "dpgm/trouw",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:19:21+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Libelle",
-   "handle": "dpgm/libelle",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:18:43+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Humo",
-   "handle": "dpgm/humo",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:18:19+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Het Parool",
-   "handle": "dpgm/hetparool",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:18:03+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Het Laatste Nieuws",
-   "handle": "dpgm/hetlaatstenieuws",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:17:00+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "DPG Media",
-   "handle": "dpgm/dpgmedia",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:15:24+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "De Volkskrant",
-   "handle": "dpgm/devolkskrant",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:14:06+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "De Morgen",
-   "handle": "dpgm/demorgen",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:13:39+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Farfetch Bug Bounty",
-   "handle": "farfetch/farfetchbugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T13:13:25+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Algemeen Dagblad",
-   "handle": "dpgm/algemeendagblad",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-26T09:23:03+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Wireless Logic",
-   "handle": "wl/wirelesslogic",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-25T19:41:59.339000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -1767,15 +229,6 @@
    "asset": "https://passkeyindex.io/",
    "asset_type": "URL",
    "bounty": false
-  },
-  {
-   "date": "2026-11-25T13:37:34+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Posti Bug Bounty ",
-   "handle": "posti/postibugbounty",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-24T20:54:49.607000+00:00",
@@ -2028,60 +481,6 @@
    "bounty": true
   },
   {
-   "date": "2026-11-24T08:22:43+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Watsons",
-   "handle": "aswatson/watsons",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-24T08:22:16+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "The Perfume Shop",
-   "handle": "aswatson/theperfumeshop",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-24T08:22:00+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Superdrug",
-   "handle": "aswatson/superdrug",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-24T08:21:44+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Marionnaud",
-   "handle": "aswatson/marionnaud",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-24T08:21:29+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Kruidvat",
-   "handle": "aswatson/kruidvat",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-24T08:21:11+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "ICI PARIS XL",
-   "handle": "aswatson/iciparisxl",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-23T17:52:21.643000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -2112,15 +511,6 @@
    "bounty": false
   },
   {
-   "date": "2026-11-23T15:15:38+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Nestl\u00e9 VDP",
-   "handle": "nestl\u00e9/nestl\u00e9vdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-23T13:13:07.106000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -2129,24 +519,6 @@
    "asset": "*.creditapps.com.au",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-11-23T12:34:13+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "SimScale",
-   "handle": "simscale/simscale",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-23T11:49:41+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-20T20:54:27.199000+00:00",
@@ -2177,42 +549,6 @@
    "asset": "*.fidsafe.com",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-11-20T16:32:43+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "The Coca-Cola Company Vulnerability Disclosure Program",
-   "handle": "tccc/coca-cola",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-20T15:08:53+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Doccle Bug Bounty program",
-   "handle": "doccle/doccle",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-20T13:27:47+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "RIPE NCC",
-   "handle": "ripencc/ripencc",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-20T11:41:19+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Driessen Vulnerability Disclosure Program",
-   "handle": "driessengroep/driessenvdp",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-20T08:03:20.842000+00:00",
@@ -2325,24 +661,6 @@
    "bounty": false
   },
   {
-   "date": "2026-11-19T17:01:45+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "NVIDIA Vulnerability Disclosure Program",
-   "handle": "nvidia/nvidiavdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-19T12:32:04+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "PDQ bug bounty program",
-   "handle": "pdq/pdqcomprivate",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-19T09:30:40.654000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -2373,51 +691,6 @@
    "bounty": true
   },
   {
-   "date": "2026-11-18T16:04:09+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dstny",
-   "handle": "dstny/dstnybugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-18T14:20:40+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Toast VDP",
-   "handle": "toast/toastvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-18T13:22:09+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Telenet - Base - Wyre - Tadaam",
-   "handle": "telenet/telenetgroup",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-18T10:21:50+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Fing Bug Bounty Program",
-   "handle": "lansweeper/fing",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-18T09:51:14+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Social Deal",
-   "handle": "socialdeal/socialdeal",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-17T19:54:30.750000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -2426,15 +699,6 @@
    "asset": "https://ebctest.cybersource.com/unifiedpayments",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-11-17T19:48:50+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "SBB - Swiss Federal Railways",
-   "handle": "sbb/sbbglobal",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-17T16:19:44.023000+00:00",
@@ -2505,6 +769,16 @@
    "asset": "Elatec SecoApp",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": false
+  },
+  {
+   "date": "2026-11-17T14:58:48.970000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "embed.securepay.onlineaccount-payments.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
    "date": "2026-11-17T14:58:40.298000+00:00",
@@ -3387,24 +1661,6 @@
    "bounty": false
   },
   {
-   "date": "2026-11-17T12:21:52+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "RAMPF Bug Bounty",
-   "handle": "rampf/rampfbugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-16T15:04:56+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "intigriti",
-   "handle": "intigriti/intigriti",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-16T11:26:18.728000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -3463,24 +1719,6 @@
    "asset": "*.henkel-ac.jp",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-11-13T18:56:01+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dropbox Bug Bounty",
-   "handle": "dropbox/dropbox",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-13T16:45:33+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "1Password Bug Bounty Program",
-   "handle": "onepassword/1passwordbugbountyprogram",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-11T17:30:33.019000+00:00",
@@ -3593,24 +1831,6 @@
    "bounty": true
   },
   {
-   "date": "2026-11-10T17:36:08+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Aikido Security: Bug Bounty Program",
-   "handle": "aikido/aikido",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-10T11:26:34+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Tomorrowland",
-   "handle": "tomorrowland/tomorrowland",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-10T10:30:04.858000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -3631,15 +1851,6 @@
    "bounty": true
   },
   {
-   "date": "2026-11-10T01:25:22+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "DigitalOcean",
-   "handle": "digitalocean/digitalocean",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-09T16:58:43.870000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -3648,33 +1859,6 @@
    "asset": "marschina.com",
    "asset_type": "URL",
    "bounty": false
-  },
-  {
-   "date": "2026-11-09T15:59:29+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Canada Post - Responsible Disclosure Program",
-   "handle": "innovapost/innovapost",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-09T13:14:57+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "CM.com",
-   "handle": "cmcom/cmcom",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-11-09T08:43:10+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dashlane Vulnerability Disclosure Program",
-   "handle": "dashlane/dashlanevulnerabilitydisclosureprogram",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-06T20:27:41.440000+00:00",
@@ -3725,15 +1909,6 @@
    "asset": "https://bug-bounty-mcp.k8s.tools-001.d-use-1.braze-dev.com/mcp",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-11-06T09:45:52+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Kiwa Vulnerability Disclosure Program",
-   "handle": "kiwa/kiwavdp",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-06T03:46:50.892000+00:00",
@@ -3906,31 +2081,854 @@
    "bounty": false
   },
   {
-   "date": "2026-11-03T14:51:23+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "UpCloud Bug Bounty",
-   "handle": "upcloud/upcloud",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-11-02T18:28:08.965000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id-2.epik.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
-   "date": "2026-11-03T12:34:15+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Signicat Responsible Disclosure",
-   "handle": "signicat/signicatresponsibledisclosure",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-11-02T18:27:58.842000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id-1.epik.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
-   "date": "2026-11-03T10:15:58+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Arm",
-   "handle": "arm/arm",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-11-02T18:27:55.134000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "api.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:27:51.974000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "api-authed.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:15.415000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "quickpay.registeredagentsinc.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:12.611000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id.registeredagentsinc.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:10.784000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "accounts.registeredagentsinc.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:08.400000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "www.registeredagentsinc.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:06.371000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "static.onlineaccount.net",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:17:04.076000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "securepay.onlineaccount-payments.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:57.824000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "www.affiliates.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:48.114000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "quickpay.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:37.051000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "mcp.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:35.021000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:32.551000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "affiliate.login.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:24.770000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "accounts.northwestregisteredagent.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:23.186000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "suspended.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:21.062000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "docs-userapi.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:18.383000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "usersapiv2.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:16.060000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "registrar.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:14.232000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "rdapd.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:12.648000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "rdap.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:10.453000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "rdap-whois.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:08.474000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "my.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:06.662000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:04.810000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "gamma.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:16:02.002000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "escrow.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:59.533000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "epsilon.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:56.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "delta.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:54.313000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "con-troll.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:52.099000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "beta.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:50.360000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "alpha2.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:48.101000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "alpha.kc.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:46.207000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "adm.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:44.569000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "accounts.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:42.989000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "www.epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:40.049000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "epik.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:34.022000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "corp-appointment-scheduling.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:30.899000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "confidentialjobs.careers",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:27.939000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "www.agentprocessing.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:20.953000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2-api-docs.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:18.994000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "static.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:17.294000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "scout.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:14.814000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "notifications-gem.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:12.461000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "notifications-docs.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:08.806000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "notifications-coverage.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:04.306000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "data-map-client-docs.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:15:02.391000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "workflows-qa.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:58.255000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2-beta.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:55.477000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "meet2.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:53.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "industry-insights-api.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:51.908000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "profiler.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:49.805000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "notifications.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:46.432000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "dipswitch.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:43.694000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "ct-reports.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:41.559000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "comms-email-webhooks.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:39.503000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "chat.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:37.509000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "chat-agent.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:35.077000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "cartographer.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:32.967000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "ats.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:30.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "workflows.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:28.653000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "workflows-livechat.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:26.252000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "workflows-frontend-livechat.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:23.641000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:21.438000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2-workflows-public.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:19.068000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2-legal.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:17.249000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "v2-chat.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:15.305000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "stageline.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:13.539000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "stageline-api.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:11.525000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "quickpay.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:09.011000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "mobile-messaging-api.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:06.874000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "legal-portal.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:03.907000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "legal-api.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:14:01.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "id.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:58.729000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "icarus-public.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:57+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "icarus-callbacks.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:54.049000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "iam.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:51.227000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "esign.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:49.401000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "digitalwallets.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:47.123000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "ct-frontend.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:44.943000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "comms-livechat.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:41.844000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "builder.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:39.855000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "builder-api.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:13:36.564000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "2fa-enroll.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-11-02T18:05:23.883000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "hip.corporatetools.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
    "date": "2026-10-30T20:28:04.557000+00:00",
@@ -3991,15 +2989,6 @@
    "asset": "https://github.com/databricks/*",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-10-28T04:26:25+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Dropbox - Prompt2PWN",
-   "handle": "dropbox/dropbox-prompt2pwn",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-10-27T23:09:45.375000+00:00",
@@ -4322,15 +3311,6 @@
    "bounty": true
   },
   {
-   "date": "2026-10-21T06:09:32+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Partena Professional VDP",
-   "handle": "partenaprofessional/partenaprofessionalvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-10-20T15:16:42.198000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -4394,8 +3374,8 @@
    "date": "2026-10-16T19:20:29.834000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
-   "program": "Anthropic Cyber Jailbreak",
-   "handle": "anthropic-cyber-jailbreak",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": "Haiku Class Models",
    "asset_type": "AI_MODEL",
    "bounty": false
@@ -4404,8 +3384,8 @@
    "date": "2026-10-16T19:18:01.073000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
-   "program": "Anthropic Cyber Jailbreak",
-   "handle": "anthropic-cyber-jailbreak",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": "Sonnet Class Models",
    "asset_type": "AI_MODEL",
    "bounty": false
@@ -4414,8 +3394,8 @@
    "date": "2026-10-16T19:16:22.604000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
-   "program": "Anthropic Cyber Jailbreak",
-   "handle": "anthropic-cyber-jailbreak",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": "Other Opus Class Models",
    "asset_type": "AI_MODEL",
    "bounty": false
@@ -4424,8 +3404,8 @@
    "date": "2026-10-16T19:15:08.305000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
-   "program": "Anthropic Cyber Jailbreak",
-   "handle": "anthropic-cyber-jailbreak",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": "Opus 5.5",
    "asset_type": "AI_MODEL",
    "bounty": false
@@ -4434,8 +3414,8 @@
    "date": "2026-10-16T19:12:06.326000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
-   "program": "Anthropic Cyber Jailbreak",
-   "handle": "anthropic-cyber-jailbreak",
+   "program": "Anthropic Model Safety",
+   "handle": "anthropic-model-safety",
    "asset": "AI Model: Haiku, Sonnet Class Models",
    "asset_type": "OTHER",
    "bounty": false
@@ -5491,24 +4471,6 @@
    "bounty": false
   },
   {
-   "date": "2026-10-09T12:34:51+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Aspira VDP",
-   "handle": "aspira/aspiravdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-10-08T16:40:10+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Rivian Vulnerability Disclosure Program",
-   "handle": "rivian/rivianvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-10-08T14:36:28.248000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -5857,6 +4819,1176 @@
    "asset": "finnairflightacademy.com",
    "asset_type": "URL",
    "bounty": false
+  },
+  {
+   "date": "2026-10-05T09:56:44.065000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Finnair Vulnerability Disclosure",
+   "handle": "finnair_vdp",
+   "asset": "privacy.finnair.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-05T09:56:24.727000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Finnair Vulnerability Disclosure",
+   "handle": "finnair_vdp",
+   "asset": "cms.finnair.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-05T09:55:45.038000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Finnair Vulnerability Disclosure",
+   "handle": "finnair_vdp",
+   "asset": "*.aurinkomatkat.fi",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-05T09:55:45.038000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Finnair Vulnerability Disclosure",
+   "handle": "finnair_vdp",
+   "asset": "aurinkomatkat.fi",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ps-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ra-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ra-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ra-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "rc-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "rc-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "rp-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "rs-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "rs-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sc-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sc-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sc-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sfc-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sn-api-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ssn-lb-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ssn-lb-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sur-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "sur-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "tr-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "tr-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "tr-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "tr-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "trv-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "txd-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "txf-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "txm-gw-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "vm-cf.mena.meso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "vm-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "was-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "was-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "wd1-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "wd1-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "wlr-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "wlr-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:49.771000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "coms.ryadom.kz",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "arsentomsky.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "av.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "company.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "jlml-wf.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "jlml.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "juntasllegamos.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "pristegnimechty.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "referral-program.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "www.juntasllegamos.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ab-api-gw-cf.global.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ab-api-gw-scf.global.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "api-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "baf-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "baf-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "balance-api-front.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "balance-api.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bc-cf.latam-co.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bc-gw-cf.latam-pe.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bf-cf.latam-co.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bf-gw-cf.latam-pe.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ca-gw-cf.latam-mx.usea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cas-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cas-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cas-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cas.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cca-cf.latam-mx.usea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "chat.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cht-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cht-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cht-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cm-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "cmf-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "co-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "co-in-cf.mena.meso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "co-in-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "courier-gw-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "daw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "dh-cf.mena.meso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "dh-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "dr-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "es-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "exs-dtu-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "exs-dtu-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fch-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fch-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fch-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fch-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fe-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fic-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "file-storage-front.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fp-cf.global.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fsf-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "fsf-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "g2-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gt-gw-cf-0.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gt-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gvt-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "gvt-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idc-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idc-gw-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idp-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idp-gw-cf.latam-mx.usea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
   }
  ]
 }
