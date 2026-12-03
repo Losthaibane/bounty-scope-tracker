@@ -1,78 +1,161 @@
 {
- "generated_at": "2026-12-02T02:08:37.252371+00:00",
+ "generated_at": "2026-12-03T07:02:15.754869+00:00",
  "changes": [
   {
-   "date": "2026-12-02T02:08:37.252371+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Corporate Tools",
-   "handle": "corporatetools",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-02T02:08:37.252371+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Abercrombie & Fitch Bug Bounty",
-   "handle": "abercrombie_fitch_bbp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-02T02:08:37.252371+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-02T02:08:37.252371+00:00",
+   "date": "2026-12-03T07:02:15.754869+00:00",
    "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/",
+   "platform": "hackerone",
+   "program": "Treasury Board of Canada Secretariat/Secr\u00e9tariat du Conseil du Tr\u00e9sor du Canada",
+   "handle": "tbs-sct",
+   "asset": "app.login-connexion.canada.ca",
    "asset_type": null
   },
   {
-   "date": "2026-12-02T02:08:37.252371+00:00",
+   "date": "2026-12-03T07:02:15.754869+00:00",
    "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(hu|ro|com.tr)/",
+   "platform": "hackerone",
+   "program": "Treasury Board of Canada Secretariat/Secr\u00e9tariat du Conseil du Tr\u00e9sor du Canada",
+   "handle": "tbs-sct",
+   "asset": "app.migration.login-connexion.canada.ca",
    "asset_type": null
   },
   {
-   "date": "2026-12-02T02:08:37.252371+00:00",
+   "date": "2026-12-03T07:02:15.754869+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Uphold",
+   "handle": "Uphold/upholdcom",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-03T07:02:15.754869+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Axel Springer National Media & Tech",
+   "handle": "axelspringerse/nmt",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-02T18:17:32.995000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "DECATHLON",
-   "handle": "decathlon",
-   "asset": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "Regions Financial",
+   "handle": "regions_financial",
+   "asset": "*.regionsapps.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-02T18:17:02.999000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Regions Financial",
+   "handle": "regions_financial",
+   "asset": "*.rgbk.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-02T18:16:39.263000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Regions Financial",
+   "handle": "regions_financial",
+   "asset": "*.enerbank.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-02T08:44:31.048000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "d-you App & German EUDI Wallet Ecosystem",
+   "handle": "common_codes",
+   "asset": "https://pid-provider.bundesdruckerei.de/",
+   "asset_type": "API",
    "bounty": true
   },
   {
-   "date": "2026-12-02T02:08:37.252371+00:00",
-   "type": "new_program",
-   "platform": "yeswehack",
-   "program": "KOMOJU - Public Bug Bounty Program",
-   "handle": "komoju-public-bug-bounty-program",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-02T08:44:31.048000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "d-you App & German EUDI Wallet Ecosystem",
+   "handle": "common_codes",
+   "asset": "https://pidp-tsl.pid-provider.bundesdruckerei.de/",
+   "asset_type": "API",
+   "bounty": true
   },
   {
-   "date": "2026-12-02T02:08:37.252371+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "NVIDIA Public Bug Bounty",
-   "handle": "nvidia/nvidiapublicbugbounty",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-02T08:44:31.048000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "d-you App & German EUDI Wallet Ecosystem",
+   "handle": "common_codes",
+   "asset": "https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/",
+   "asset_type": "API",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T08:44:31.048000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "d-you App & German EUDI Wallet Ecosystem",
+   "handle": "common_codes",
+   "asset": "https://preprod.pid-provider.bundesdruckerei.de/",
+   "asset_type": "API",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T03:59:29.840000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "spacexsi.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T03:43:22.782000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "co.anysphere.cursor",
+   "asset_type": "APPLE_STORE_APP_ID",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T03:42:41.049000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "Grok Build Desktop",
+   "asset_type": "DOWNLOADABLE_EXECUTABLES",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T03:41:53.148000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "ai.x.grok.bot",
+   "asset_type": "GOOGLE_PLAY_APP_ID",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-02T03:39:12.361000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "X / xAI",
+   "handle": "x",
+   "asset": "co.anysphere.sand",
+   "asset_type": "APPLE_STORE_APP_ID",
+   "bounty": true
   },
   {
    "date": "2026-12-01T19:08:01.636000+00:00",
@@ -145,15 +228,6 @@
    "bounty": true
   },
   {
-   "date": "2026-12-01T16:44:25+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Skoda Auto Bug Bounty Program",
-   "handle": "skodaauto/skodaautoprivatebugbountyprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-12-01T16:13:14.929000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -164,24 +238,6 @@
    "bounty": true
   },
   {
-   "date": "2026-12-01T07:49:52+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dstny",
-   "handle": "dstny/dstnybugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-01T07:40:18+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-12-01T01:49:49.022000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -190,15 +246,6 @@
    "asset": "Fable 5.2",
    "asset_type": "AI_MODEL",
    "bounty": false
-  },
-  {
-   "date": "2026-11-30T22:29:45+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-30T19:00:09.472000+00:00",
@@ -5947,46 +5994,6 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "icl-scf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:08.303000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "idc-cf.cis.euce1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:08.303000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "idc-gw-cf.cis.euce1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:08.303000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "idp-cf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:08.303000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "idp-gw-cf.latam-mx.usea1.aws.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
