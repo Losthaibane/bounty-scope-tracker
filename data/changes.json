@@ -1,75 +1,21 @@
 {
- "generated_at": "2026-12-04T14:42:42.654803+00:00",
+ "generated_at": "2026-12-05T15:30:56.042855+00:00",
  "changes": [
   {
-   "date": "2026-12-04T14:42:42.654803+00:00",
+   "date": "2026-12-05T15:30:56.042855+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Klarna",
-   "handle": "klarna",
+   "program": "X / xAI",
+   "handle": "spacexsi",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-04T14:42:42.654803+00:00",
+   "date": "2026-12-05T15:30:56.042855+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Allekabels",
-   "handle": "rpip/allekabels",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-04T14:42:42.654803+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "DataCamp",
-   "handle": "datacamp/datacamp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-04T14:42:42.654803+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Kinepolis Group",
-   "handle": "kinepolis/website",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-04T14:42:42.654803+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Bpost",
-   "handle": "bpost/dummy",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-04T12:47:51+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dstny",
-   "handle": "dstny/dstnybugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-04T11:45:25+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "W\u00e4rtsil\u00e4 Vulnerability Disclosure Program",
-   "handle": "wartsila/wartsila-vdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-03T16:45:25+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "DigitalOcean",
-   "handle": "digitalocean/digitalocean",
+   "program": "Altera",
+   "handle": "altera/altera",
    "asset": null,
    "asset_type": null
   },
@@ -168,7 +114,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "spacexsi.com",
    "asset_type": "URL",
    "bounty": true
@@ -178,7 +124,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "co.anysphere.cursor",
    "asset_type": "APPLE_STORE_APP_ID",
    "bounty": true
@@ -188,7 +134,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "Grok Build Desktop",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
@@ -198,7 +144,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "ai.x.grok.bot",
    "asset_type": "GOOGLE_PLAY_APP_ID",
    "bounty": true
@@ -208,7 +154,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "co.anysphere.sand",
    "asset_type": "APPLE_STORE_APP_ID",
    "bounty": true
@@ -218,7 +164,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "Grok Bot Mobile",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
@@ -228,7 +174,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "Grok Bot Desktop",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
@@ -238,7 +184,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "cursor.sh",
    "asset_type": "URL",
    "bounty": true
@@ -248,7 +194,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "http://.cursor.com",
    "asset_type": "URL",
    "bounty": true
@@ -258,7 +204,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "cursor.com",
    "asset_type": "URL",
    "bounty": true
@@ -268,7 +214,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "All Other Assets",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
@@ -278,7 +224,7 @@
    "type": "scope_added",
    "platform": "hackerone",
    "program": "X / xAI",
-   "handle": "x",
+   "handle": "spacexsi",
    "asset": "Cursor Family",
    "asset_type": "DOWNLOADABLE_EXECUTABLES",
    "bounty": true
@@ -1962,15 +1908,6 @@
    "asset": "marschina.com",
    "asset_type": "URL",
    "bounty": false
-  },
-  {
-   "date": "2026-11-09T14:57:35+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "KiloCode Vulnerability Disclosure Program",
-   "handle": "anacondainc/kilocodevulnerabilitydisclosureprogram",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-11-06T20:27:41.440000+00:00",
@@ -5989,6 +5926,76 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "gvt-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ic3-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "icl-scf.euce1.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
