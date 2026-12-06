@@ -1,24 +1,6 @@
 {
- "generated_at": "2026-12-05T15:30:56.042855+00:00",
+ "generated_at": "2026-12-06T15:34:20.865633+00:00",
  "changes": [
-  {
-   "date": "2026-12-05T15:30:56.042855+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "X / xAI",
-   "handle": "spacexsi",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-05T15:30:56.042855+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Altera",
-   "handle": "altera/altera",
-   "asset": null,
-   "asset_type": null
-  },
   {
    "date": "2026-12-03T15:34:03.343000+00:00",
    "type": "scope_added",
@@ -5996,6 +5978,26 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "icl-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idc-cf.cis.euce1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "idc-gw-cf.cis.euce1.aws.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
