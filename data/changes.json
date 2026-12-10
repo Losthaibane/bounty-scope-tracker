@@ -1,99 +1,315 @@
 {
- "generated_at": "2026-12-09T20:44:36.410525+00:00",
+ "generated_at": "2026-12-10T22:29:19.204647+00:00",
  "changes": [
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity-dev.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/segmentio",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity-ng.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/sendgrid",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity-ping.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/is-agent",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity-qa.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-android",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity-uat.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-browser",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "NBA Public Bug Bounty",
-   "handle": "nba-public",
-   "asset": "identity.nba.com",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-dotnet",
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-go",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-ios",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-ios-dfp",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-java",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-management-go",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-management-python",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-mobile",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-node",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-php",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-python",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-ruby",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/stytch-rust",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/stytchauth/terraform-provider-stytch",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/twilio",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Twilio",
+   "handle": "twilio",
+   "asset": "github.com/twilio-labs",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Zebra VDP",
+   "handle": "zebra_vdp",
+   "asset": "data-capture-api.ess2dlcorep.zebra.engineering.",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Zebra VDP",
+   "handle": "zebra_vdp",
+   "asset": "emc-http-endpoint.ess2corep.zebra.engineering.",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "new_program",
-   "platform": "intigriti",
-   "program": "Uphold",
-   "handle": "Uphold/upholdcom",
+   "platform": "hackerone",
+   "program": "Stellar.org",
+   "handle": "stellar",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "WP Engine Bug Bounty",
-   "handle": "wpengine/wpenginebugbounty",
+   "program": "ADAC Bug Bounty Program",
+   "handle": "adac/adacbugbountyprogram",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Fing Bug Bounty Program",
-   "handle": "lansweeper/fing",
+   "program": "Webnode",
+   "handle": "combell/webnode",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "NVIDIA Public Bug Bounty",
-   "handle": "nvidia/nvidiapublicbugbounty",
+   "program": "Kahoot Bug Bounty Program",
+   "handle": "kahoot/kahoot",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
+   "date": "2026-12-10T22:29:19.204647+00:00",
    "type": "new_program",
+   "platform": "intigriti",
+   "program": "UZ Leuven",
+   "handle": "uz leuven/uzleuven",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Allegro",
+   "handle": "allegro/allegrobugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "eHealth Hub VZN KUL",
+   "handle": "uz leuven/ehealthhub&meta-hubvznkul",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Posti Bug Bounty ",
+   "handle": "posti/postibugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Lansweeper Bug Bounty Program",
+   "handle": "lansweeper/lansweeper1",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:29:19.204647+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Salto Home Solutions",
+   "handle": "saltosystems/saltohomesolutions",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T22:10:40+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Coveo VDP",
+   "handle": "coveo/coveovulnerabilitydisclosureprogram",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T21:55:50+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Kinepolis Group",
    "handle": "kinepolis/website",
@@ -101,25 +317,45 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-09T20:44:36.410525+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Mobile Vikings",
-   "handle": "mv/mobilevikings",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-10T21:10:48.502000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Corporate Tools",
+   "handle": "corporatetools",
+   "asset": "Website Hosting platform (customer containers, shared database, host servers)",
+   "asset_type": "OTHER",
+   "bounty": true
   },
   {
-   "date": "2026-12-09T20:34:54+00:00",
+   "date": "2026-12-10T19:17:19.095000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Anthropic",
+   "handle": "anthropic",
+   "asset": "Claude Duet",
+   "asset_type": "OTHER",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-10T17:03:11+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "SBB - Swiss Federal Railways",
-   "handle": "sbb/sbbglobal",
+   "program": "WP Engine Bug Bounty",
+   "handle": "wpengine/wpenginebugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T13:11:19+00:00",
+   "date": "2026-12-10T17:03:08+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "PDQ bug bounty program",
+   "handle": "pdq/pdqcomprivate",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-10T16:52:30+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "TrueLayer",
@@ -128,31 +364,82 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-09T12:41:02+00:00",
+   "date": "2026-12-10T06:38:42+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
+   "program": "Mobile Vikings",
+   "handle": "mv/mobilevikings",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T11:26:12+00:00",
+   "date": "2026-12-10T01:38:05+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Personio",
-   "handle": "personio/personio",
+   "program": "Altera",
+   "handle": "altera/altera",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-09T10:48:34+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Social Deal",
-   "handle": "socialdeal/socialdeal",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-09T22:34:12.611000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc",
+   "asset_type": "SMART_CONTRACT",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T22:34:09.681000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD",
+   "asset_type": "SMART_CONTRACT",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T22:34:07.234000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8",
+   "asset_type": "SMART_CONTRACT",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T22:34:02.944000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "mudwater.game",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T22:33:59.355000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "assets.mudwater.bayc.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-09T22:33:57.211000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Yuga Labs",
+   "handle": "yuga_labs",
+   "asset": "mudwater.bayc.com",
+   "asset_type": "URL",
+   "bounty": true
   },
   {
    "date": "2026-12-09T10:21:15.393000+00:00",
@@ -163,24 +450,6 @@
    "asset": "*.napoleongames.ro",
    "asset_type": "WILDCARD",
    "bounty": true
-  },
-  {
-   "date": "2026-12-09T10:12:22+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Randstad",
-   "handle": "randstad/randstad",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-09T03:11:26+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-08T20:35:36.146000+00:00",
@@ -4408,216 +4677,6 @@
    "platform": "hackerone",
    "program": "Twilio",
    "handle": "twilio",
-   "asset": "github.com/segmentio",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/sendgrid",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/is-agent",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-android",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-browser",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-dotnet",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-go",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ios",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ios-dfp",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-java",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-management-go",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-management-python",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-mobile",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-node",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-php",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-python",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ruby",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-rust",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/terraform-provider-stytch",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/twilio",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/twilio-labs",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
    "asset": "com.authy.authy",
    "asset_type": "GOOGLE_PLAY_APP_ID",
    "bounty": true
@@ -5899,86 +5958,6 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "wlr-scf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:49.771000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "coms.ryadom.kz",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "arsentomsky.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "av.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "company.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "jlml-wf.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "jlml.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "juntasllegamos.indrive.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-02T04:47:40.242000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "pristegnimechty.indrive.com",
    "asset_type": "URL",
    "bounty": true
   }
