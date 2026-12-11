@@ -1,225 +1,119 @@
 {
- "generated_at": "2026-12-10T22:29:19.204647+00:00",
+ "generated_at": "2026-12-11T23:19:06.250583+00:00",
  "changes": [
   {
-   "date": "2026-12-10T22:29:19.204647+00:00",
+   "date": "2026-12-11T23:19:06.250583+00:00",
    "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/segmentio",
+   "platform": "yeswehack",
+   "program": "YesWeHack Dojo",
+   "handle": "dojo",
+   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-56",
    "asset_type": null
   },
   {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/sendgrid",
-   "asset_type": null
+   "date": "2026-12-11T23:19:06.250583+00:00",
+   "type": "scope_added",
+   "platform": "yeswehack",
+   "program": "YesWeHack Dojo",
+   "handle": "dojo",
+   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-57",
+   "asset_type": null,
+   "bounty": false
   },
   {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/is-agent",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-android",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-browser",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-dotnet",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-go",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ios",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ios-dfp",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-java",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-management-go",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-management-python",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-mobile",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-node",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-php",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-python",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-ruby",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/stytch-rust",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/terraform-provider-stytch",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/twilio",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/twilio-labs",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Zebra VDP",
-   "handle": "zebra_vdp",
-   "asset": "data-capture-api.ess2dlcorep.zebra.engineering.",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Zebra VDP",
-   "handle": "zebra_vdp",
-   "asset": "emc-http-endpoint.ess2corep.zebra.engineering.",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
+   "date": "2026-12-11T23:19:06.250583+00:00",
    "type": "new_program",
-   "platform": "hackerone",
-   "program": "Stellar.org",
-   "handle": "stellar",
+   "platform": "intigriti",
+   "program": "Fing Bug Bounty Program",
+   "handle": "lansweeper/fing",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-10T22:29:19.204647+00:00",
+   "date": "2026-12-11T23:19:06.250583+00:00",
    "type": "new_program",
+   "platform": "intigriti",
+   "program": "Here Technologies",
+   "handle": "heretechnologies/heretechnologies",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T23:19:06.250583+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Ninja Kiwi Games Bug Bounty program",
+   "handle": "ninjakiwigames/ninjakiwigames",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T23:19:06.250583+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Sqills",
+   "handle": "sqills/sqillscorporatewebsite",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:43:28+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Adobe Public",
+   "handle": "adobe/adobepublic",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:42:56+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "BorgWarner Vulnerability Disclosure Program",
+   "handle": "borgwarner/borgwarnervdp",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:42:29+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Aspira VDP",
+   "handle": "aspira/aspiravdp",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:42:10+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Hex Vulnerability Disclosure Program",
+   "handle": "hex/hex",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:41:23+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "1Password Bug Bounty Program",
+   "handle": "onepassword/1passwordbugbountyprogram",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-11T18:37:31.023000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Marriott Bug Bounty Program",
+   "handle": "marriott",
+   "asset": "glpp.marriott.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-11T16:53:39+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "ADAC Bug Bounty Program",
    "handle": "adac/adacbugbountyprogram",
@@ -227,92 +121,11 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Webnode",
-   "handle": "combell/webnode",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Kahoot Bug Bounty Program",
-   "handle": "kahoot/kahoot",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "UZ Leuven",
-   "handle": "uz leuven/uzleuven",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Allegro",
-   "handle": "allegro/allegrobugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "eHealth Hub VZN KUL",
-   "handle": "uz leuven/ehealthhub&meta-hubvznkul",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Posti Bug Bounty ",
-   "handle": "posti/postibugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Lansweeper Bug Bounty Program",
-   "handle": "lansweeper/lansweeper1",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:29:19.204647+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Salto Home Solutions",
-   "handle": "saltosystems/saltohomesolutions",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T22:10:40+00:00",
+   "date": "2026-12-11T12:58:47+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Coveo VDP",
-   "handle": "coveo/coveovulnerabilitydisclosureprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T21:55:50+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Kinepolis Group",
-   "handle": "kinepolis/website",
+   "program": "Altera",
+   "handle": "altera/altera",
    "asset": null,
    "asset_type": null
   },
@@ -335,51 +148,6 @@
    "asset": "Claude Duet",
    "asset_type": "OTHER",
    "bounty": true
-  },
-  {
-   "date": "2026-12-10T17:03:11+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "WP Engine Bug Bounty",
-   "handle": "wpengine/wpenginebugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T17:03:08+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "PDQ bug bounty program",
-   "handle": "pdq/pdqcomprivate",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T16:52:30+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "TrueLayer",
-   "handle": "truelayer/truelayer",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T06:38:42+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Mobile Vikings",
-   "handle": "mv/mobilevikings",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-10T01:38:05+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Altera",
-   "handle": "altera/altera",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-09T22:34:12.611000+00:00",
@@ -5958,6 +5726,266 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "wlr-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:49.771000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "coms.ryadom.kz",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "arsentomsky.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "av.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "company.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "jlml-wf.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "jlml.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "juntasllegamos.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "pristegnimechty.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "referral-program.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:40.242000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "www.juntasllegamos.indrive.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ab-api-gw-cf.global.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ab-api-gw-scf.global.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "api-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ath-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "baf-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "baf-gw-scf.sa.apse1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "balance-api-front.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "balance-api.eu-east-1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bc-cf.latam-co.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bc-gw-cf.latam-pe.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bdu-gw-scf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bf-cf.latam-co.saea1.aws.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
