@@ -1,105 +1,99 @@
 {
- "generated_at": "2026-12-11T23:19:06.250583+00:00",
+ "generated_at": "2026-12-12T21:59:42.932310+00:00",
  "changes": [
   {
-   "date": "2026-12-11T23:19:06.250583+00:00",
+   "date": "2026-12-12T21:59:42.932310+00:00",
    "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "YesWeHack Dojo",
-   "handle": "dojo",
-   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-56",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.loctite-guide-maintenance.be",
    "asset_type": null
   },
   {
-   "date": "2026-12-11T23:19:06.250583+00:00",
+   "date": "2026-12-12T21:59:42.932310+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.loctite-guide-vedligeholdelses.no",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-12T21:59:42.932310+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.loctite-lighting-dreams.fr",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-12T21:59:42.932310+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.loctite-lighting-dreams.nl",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-12T21:59:42.932310+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Newegg",
+   "handle": "newegg",
+   "asset": "sellingpilot.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-12T21:59:42.932310+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Newegg",
+   "handle": "newegg",
+   "asset": "www.sellingpilot.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-12T05:17:27.747000+00:00",
    "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "YesWeHack Dojo",
-   "handle": "dojo",
-   "asset": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-57",
-   "asset_type": null,
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.weilburgergraphics.com",
+   "asset_type": "WILDCARD",
    "bounty": false
   },
   {
-   "date": "2026-12-11T23:19:06.250583+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Fing Bug Bounty Program",
-   "handle": "lansweeper/fing",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-12T05:15:46.182000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.icpindustrial.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
   },
   {
-   "date": "2026-12-11T23:19:06.250583+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Here Technologies",
-   "handle": "heretechnologies/heretechnologies",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-12T05:15:28.065000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.pielcolor.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
   },
   {
-   "date": "2026-12-11T23:19:06.250583+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Ninja Kiwi Games Bug Bounty program",
-   "handle": "ninjakiwigames/ninjakiwigames",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T23:19:06.250583+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Sqills",
-   "handle": "sqills/sqillscorporatewebsite",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T18:43:28+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Adobe Public",
-   "handle": "adobe/adobepublic",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T18:42:56+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "BorgWarner Vulnerability Disclosure Program",
-   "handle": "borgwarner/borgwarnervdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T18:42:29+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Aspira VDP",
-   "handle": "aspira/aspiravdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T18:42:10+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T18:41:23+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "1Password Bug Bounty Program",
-   "handle": "onepassword/1passwordbugbountyprogram",
-   "asset": null,
-   "asset_type": null
+   "date": "2026-12-12T05:15:05.133000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.stahl.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
   },
   {
    "date": "2026-12-11T18:37:31.023000+00:00",
@@ -110,24 +104,6 @@
    "asset": "glpp.marriott.com",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-12-11T16:53:39+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "ADAC Bug Bounty Program",
-   "handle": "adac/adacbugbountyprogram",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-11T12:58:47+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Altera",
-   "handle": "altera/altera",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-10T21:10:48.502000+00:00",
@@ -1288,16 +1264,6 @@
    "asset": "*.fidsafe.com",
    "asset_type": "WILDCARD",
    "bounty": false
-  },
-  {
-   "date": "2026-11-20T08:03:20.842000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Newegg",
-   "handle": "newegg",
-   "asset": "www.sellingpilot.com",
-   "asset_type": "URL",
-   "bounty": true
   },
   {
    "date": "2026-11-19T20:02:25.577000+00:00",
@@ -5986,6 +5952,46 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "bf-cf.latam-co.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bf-gw-cf.latam-pe.saea1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-gw-cf.africa.afso1.aws.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-02T04:47:08.303000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "bid-gw-scf.sa.apse1.aws.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
