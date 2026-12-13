@@ -1,59 +1,61 @@
 {
- "generated_at": "2026-12-12T21:59:42.932310+00:00",
+ "generated_at": "2026-12-13T21:22:59.959598+00:00",
  "changes": [
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
+   "date": "2026-12-13T21:22:59.959598+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-guide-maintenance.be",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "Smokescreen Open Source Project",
    "asset_type": null
   },
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
+   "date": "2026-12-13T21:22:59.959598+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-guide-vedligeholdelses.no",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "Stripe CLI",
    "asset_type": null
   },
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
+   "date": "2026-12-13T21:22:59.959598+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-lighting-dreams.fr",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "Stripe Open Source",
    "asset_type": null
   },
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Henkel",
-   "handle": "henkel_vdp",
-   "asset": "*.loctite-lighting-dreams.nl",
+   "date": "2026-12-13T21:22:59.959598+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Allegro",
+   "handle": "allegro/allegrobugbounty",
+   "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
-   "type": "scope_removed",
+   "date": "2026-12-13T07:51:58.591000+00:00",
+   "type": "scope_added",
    "platform": "hackerone",
-   "program": "Newegg",
-   "handle": "newegg",
-   "asset": "sellingpilot.com",
-   "asset_type": null
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "Stripe-supported Connectors",
+   "asset_type": "OTHER",
+   "bounty": true
   },
   {
-   "date": "2026-12-12T21:59:42.932310+00:00",
-   "type": "scope_removed",
+   "date": "2026-12-13T07:40:12.984000+00:00",
+   "type": "scope_added",
    "platform": "hackerone",
-   "program": "Newegg",
-   "handle": "newegg",
-   "asset": "www.sellingpilot.com",
-   "asset_type": null
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "Stripe Retained Developer Tools",
+   "asset_type": "OTHER",
+   "bounty": true
   },
   {
    "date": "2026-12-12T05:17:27.747000+00:00",
