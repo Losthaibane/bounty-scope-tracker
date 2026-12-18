@@ -1,89 +1,80 @@
 {
- "generated_at": "2026-12-17T12:54:11.308333+00:00",
+ "generated_at": "2026-12-18T12:33:59.338578+00:00",
  "changes": [
   {
-   "date": "2026-12-17T12:54:11.308333+00:00",
+   "date": "2026-12-18T12:33:59.338578+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
    "program": "Fiserv",
    "handle": "fiserv",
-   "asset": "https://agg-uat.api.fiservapps.com",
+   "asset": "https://diners-3ds.polcard.com.pl",
    "asset_type": null
   },
   {
-   "date": "2026-12-17T12:54:11.308333+00:00",
+   "date": "2026-12-18T12:33:59.338578+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://alldataconnect-uat.fiservapps.com",
+   "program": "Marriott Bug Bounty Program",
+   "handle": "marriott",
+   "asset": "*.marriott.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-17T12:54:11.308333+00:00",
+   "date": "2026-12-18T12:33:59.338578+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://apply.lead.bank",
+   "program": "Goldman Sachs",
+   "handle": "goldmansachs",
+   "asset": "*.gspublishing.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-17T12:54:11.308333+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://cashbank.cashedge.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T12:54:11.308333+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://memberapps-admin.montanahealthfcu.org",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T12:54:11.308333+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://newapplication-admin.lead.bank",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T12:54:11.308333+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://stageceft.transfers.bankofamerica.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T12:54:11.308333+00:00",
+   "date": "2026-12-18T12:33:59.338578+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Ninja Kiwi Games Bug Bounty program",
-   "handle": "ninjakiwigames/ninjakiwigames",
+   "program": "Fing Bug Bounty Program",
+   "handle": "lansweeper/fing",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-17T11:59:28+00:00",
+   "date": "2026-12-18T12:33:59.338578+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "WP Engine Bug Bounty",
+   "handle": "wpengine/wpenginebugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-18T12:33:59.338578+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Salto Home Solutions",
+   "handle": "saltosystems/saltohomesolutions",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-18T12:33:59.338578+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "UZ Leuven",
+   "handle": "uz leuven/uzleuven",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-18T12:26:49+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "University of Basel VDP",
-   "handle": "universityofbasel/universityofbaselvdp",
+   "program": "Axel Springer National Media & Tech",
+   "handle": "axelspringerse/nmt",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-17T09:36:25+00:00",
+   "date": "2026-12-18T10:39:58+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "Kinepolis Group",
@@ -92,29 +83,38 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-17T09:05:18+00:00",
+   "date": "2026-12-18T10:34:26+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Kahoot Bug Bounty Program",
-   "handle": "kahoot/kahoot",
+   "program": "VRT",
+   "handle": "vrtnv/vrtnv",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-17T08:07:56+00:00",
+   "date": "2026-12-17T17:11:50+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Tweakers",
-   "handle": "dpgm/tweakers",
+   "program": "Nexuzhealth Web PACS",
+   "handle": "uz leuven/nexuzhealthwebpacs",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-16T23:30:42+00:00",
+   "date": "2026-12-17T15:50:13+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Lightspark Public Bug Bounty",
-   "handle": "lightspark/lightsparkpublicbugbounty",
+   "program": "Rivian Vulnerability Disclosure Program",
+   "handle": "rivian/rivianvdp",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-17T15:49:21+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Rivian Bug Bounty",
+   "handle": "rivian/rivianbugbounty",
    "asset": null,
    "asset_type": null
   },
