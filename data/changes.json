@@ -1,54 +1,27 @@
 {
- "generated_at": "2026-12-18T12:33:59.338578+00:00",
+ "generated_at": "2026-12-19T11:55:29.029924+00:00",
  "changes": [
   {
-   "date": "2026-12-18T12:33:59.338578+00:00",
+   "date": "2026-12-19T11:55:29.029924+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Fiserv",
-   "handle": "fiserv",
-   "asset": "https://diners-3ds.polcard.com.pl",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "*.link.co",
    "asset_type": null
   },
   {
-   "date": "2026-12-18T12:33:59.338578+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "*.marriott.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-18T12:33:59.338578+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "Goldman Sachs",
-   "handle": "goldmansachs",
-   "asset": "*.gspublishing.com",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-18T12:33:59.338578+00:00",
+   "date": "2026-12-19T11:55:29.029924+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Fing Bug Bounty Program",
-   "handle": "lansweeper/fing",
+   "program": "Daytona Bug Bounty",
+   "handle": "daytona/daytonabugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-18T12:33:59.338578+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "WP Engine Bug Bounty",
-   "handle": "wpengine/wpenginebugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-18T12:33:59.338578+00:00",
-   "type": "new_program",
+   "date": "2026-12-18T21:05:22+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Salto Home Solutions",
    "handle": "saltosystems/saltohomesolutions",
@@ -56,65 +29,80 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-18T12:33:59.338578+00:00",
-   "type": "new_program",
+   "date": "2026-12-18T18:47:10.263000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Visa",
+   "handle": "visa",
+   "asset": "https://ebctest.cybersource.com/oauth",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T17:25:52.613000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "*.link.com",
+   "asset_type": "WILDCARD",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T17:25:52.613000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "app.link.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T17:25:52.613000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "crypto.link.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T17:25:52.613000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "link.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T17:25:52.613000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Stripe",
+   "handle": "stripe",
+   "asset": "app.onelink.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-18T14:57:26+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
-   "program": "UZ Leuven",
-   "handle": "uz leuven/uzleuven",
+   "program": "Driessen Vulnerability Disclosure Program",
+   "handle": "driessengroep/driessenvdp",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-18T12:26:49+00:00",
+   "date": "2026-12-18T13:10:07+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Axel Springer National Media & Tech",
-   "handle": "axelspringerse/nmt",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-18T10:39:58+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Kinepolis Group",
-   "handle": "kinepolis/website",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-18T10:34:26+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "VRT",
-   "handle": "vrtnv/vrtnv",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T17:11:50+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Nexuzhealth Web PACS",
-   "handle": "uz leuven/nexuzhealthwebpacs",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T15:50:13+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Rivian Vulnerability Disclosure Program",
-   "handle": "rivian/rivianvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-17T15:49:21+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Rivian Bug Bounty",
-   "handle": "rivian/rivianbugbounty",
+   "program": "Intigriti Private",
+   "handle": "intigriti/intigritiprivate",
    "asset": null,
    "asset_type": null
   },
@@ -5985,6 +5973,26 @@
    "program": "inDrive",
    "handle": "indrive",
    "asset": "ps-gw-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ra-cf.euce1.indriverapp.com",
+   "asset_type": "URL",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-05T06:13:55.652000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "inDrive",
+   "handle": "indrive",
+   "asset": "ra-gw-cf.euce1.indriverapp.com",
    "asset_type": "URL",
    "bounty": true
   }
