@@ -1,6 +1,154 @@
 {
- "generated_at": "2026-12-20T12:02:12.724125+00:00",
+ "generated_at": "2026-12-21T14:59:40.081667+00:00",
  "changes": [
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Flipkart",
+   "handle": "flipkart",
+   "asset": "accounts.myntra.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Flipkart",
+   "handle": "flipkart",
+   "asset": "https://*.payzippy.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "hackerone",
+   "program": "GoCD",
+   "handle": "gocd",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "scope_added",
+   "platform": "yeswehack",
+   "program": "VFS Global Bug Bounty Program",
+   "handle": "vfs-global-bug-bounty-program",
+   "asset": "expocitydubaivfs.com",
+   "asset_type": null,
+   "bounty": true
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Doccle Bug Bounty program",
+   "handle": "doccle/doccle",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Daytona Bug Bounty",
+   "handle": "daytona/daytonabugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Salto Home Solutions",
+   "handle": "saltosystems/saltohomesolutions",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Axel Springer National Media & Tech",
+   "handle": "axelspringerse/nmt",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Business Insider",
+   "handle": "axelspringerse/insiderinc",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "PDQ bug bounty program",
+   "handle": "pdq/pdqcomprivate",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T14:59:40.081667+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Allegro",
+   "handle": "allegro/allegrobugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T08:52:50+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Here Technologies",
+   "handle": "heretechnologies/heretechnologies",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T07:27:28+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Ivo: AI VDP",
+   "handle": "ivoai/ivovulnerabilitydisclosureprogram",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-21T05:32:02.031000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Alshaya",
+   "handle": "alshaya",
+   "asset": "eyewacdn.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-21T05:31:38.349000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Alshaya",
+   "handle": "alshaya",
+   "asset": "theopticalclub.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-21T05:28:35.151000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Alshaya",
+   "handle": "alshaya",
+   "asset": "eyewa.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
   {
    "date": "2026-12-18T18:47:10.263000+00:00",
    "type": "scope_added",
@@ -5840,166 +5988,6 @@
    "asset": "fast.finnair.com",
    "asset_type": "URL",
    "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:01:07.272000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "customercare.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:00:50.776000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "easy.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:00:32.892000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "partners.finnair.fi",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T09:57:04.279000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "finnairflightacademy.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T09:56:44.065000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "privacy.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T09:56:24.727000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "cms.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T09:55:45.038000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.aurinkomatkat.fi",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T09:55:45.038000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "aurinkomatkat.fi",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "ps-gw-cf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "ra-cf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "ra-gw-cf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "ra-gw-scf.euce1.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "rc-cf.africa.afso1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "rc-gw-scf.sa.apse1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "rp-gw-scf.sa.apse1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T06:13:55.652000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "inDrive",
-   "handle": "indrive",
-   "asset": "rs-gw-cf.africa.afso1.aws.indriverapp.com",
-   "asset_type": "URL",
-   "bounty": true
   }
  ]
 }
