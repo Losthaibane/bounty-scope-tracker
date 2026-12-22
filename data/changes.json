@@ -1,100 +1,288 @@
 {
- "generated_at": "2026-12-21T14:59:40.081667+00:00",
+ "generated_at": "2026-12-22T13:52:58.163000+00:00",
  "changes": [
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Flipkart",
-   "handle": "flipkart",
-   "asset": "accounts.myntra.com",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "*www.domainname.com",
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "scope_removed",
    "platform": "hackerone",
-   "program": "Flipkart",
-   "handle": "flipkart",
-   "asset": "https://*.payzippy.com",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Core Web Properties",
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Mobile Properties",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Non-Core Web Properties",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "finzfin.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "finzjr.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "http://nearme.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "https://e.oppo.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "myoppo.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "open.oppomobile.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "oppo.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "oppomoble.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Fiserv",
+   "handle": "fiserv",
+   "asset": "http://amex.apac.3ds.firstdata.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Fiserv",
+   "handle": "fiserv",
+   "asset": "http://apac.3ds.firstdata.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Fiserv",
+   "handle": "fiserv",
+   "asset": "http://discover.apac.3ds.firstdata.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Fiserv",
+   "handle": "fiserv",
+   "asset": "http://mc.apac.3ds.firstdata.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Fiserv",
+   "handle": "fiserv",
+   "asset": "http://visa.apac.3ds.firstdata.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "login-dev.nba.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "login-qa.nba.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "login-uat.nba.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "NBA Public Bug Bounty",
+   "handle": "nba-public",
+   "asset": "login.nba.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "TransUnion LLC",
+   "handle": "transunion",
+   "asset": "access01.transunion.co.uk",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "TransUnion LLC",
+   "handle": "transunion",
+   "asset": "yesbankgateway.cibil.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "Mars",
+   "handle": "mars",
+   "asset": "marschina.com",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "GoCD",
-   "handle": "gocd",
+   "program": "Brave Software",
+   "handle": "brave",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "VFS Global Bug Bounty Program",
-   "handle": "vfs-global-bug-bounty-program",
-   "asset": "expocitydubaivfs.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Doccle Bug Bounty program",
-   "handle": "doccle/doccle",
+   "program": "Lansweeper Bug Bounty Program",
+   "handle": "lansweeper/lansweeper1",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Daytona Bug Bounty",
-   "handle": "daytona/daytonabugbounty",
+   "program": "NVIDIA Public Bug Bounty",
+   "handle": "nvidia/nvidiapublicbugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Salto Home Solutions",
-   "handle": "saltosystems/saltohomesolutions",
+   "program": "Kinepolis Group",
+   "handle": "kinepolis/website",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Axel Springer National Media & Tech",
-   "handle": "axelspringerse/nmt",
+   "program": "TrueLayer",
+   "handle": "truelayer/truelayer",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
+   "date": "2026-12-22T13:52:58.163000+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Business Insider",
-   "handle": "axelspringerse/insiderinc",
+   "program": "Flywire Vulnerability Disclose Program",
+   "handle": "flywire/flywirevulnerabilitydiscloseprogram",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
-   "type": "new_program",
+   "date": "2026-12-22T11:31:42+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
-   "program": "PDQ bug bounty program",
-   "handle": "pdq/pdqcomprivate",
+   "program": "ING Responsible Disclosure",
+   "handle": "ing/ing-responsible-disclosure",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-21T14:59:40.081667+00:00",
-   "type": "new_program",
+   "date": "2026-12-22T09:02:20+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Allegro",
    "handle": "allegro/allegrobugbounty",
@@ -102,7 +290,1087 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-21T08:52:50+00:00",
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 11",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 12",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 12R",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 13",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 13R",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 13s",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 15",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus 15R",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus N6",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus N6 Lite",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus N6x",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord 4",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord 5",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord 6",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord CE5",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord CE6",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Nord CE6 Lite",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:37:00.687000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "OnePlus Open",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 80x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 90 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 90x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO Power 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme Note 70T",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme Note 70s",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme Note 80",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme Note 80s",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P3 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P3 Lite",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P3 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P3 Ultra 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P3x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P4 Lite",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P4 Power 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P4R 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P4s 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:54.888000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme P4x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 15T 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 15x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16 Lite 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16 Pro+ 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16T 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 16x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 6",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 6T",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 7",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 7 Pro",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 7T",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme GT 8 Pro",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 100x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 80 Lite",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 80 Lite 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:34:04.039000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme NARZO 80 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:33:24.672000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 14 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:33:24.672000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 14 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:33:24.672000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 14 Pro+ 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:33:24.672000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 14T 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:33:24.672000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "realme 14x 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F31 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F31 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F31 Pro+ 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F33 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F33 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F35 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:32:28.812000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F35 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 Pro Max 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 Pro Mini 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15c 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno16 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno16 F 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno16 FS 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno16 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:50.545000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno16c 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno12 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno12 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 A",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 F",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 F 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 FS 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno13 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno14 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno14 F 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno14 FS 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno14 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 A",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 F 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 FS 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:30:31.790000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Reno15 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find N2 Flip",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find N3",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find N3 Flip",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find N5",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find N6",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X10",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X10 Pro Max",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X8",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X8 Pro",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X9",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X9 Pro",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X9 Ultra",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:58.986000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "Find X9s",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:24.837000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F29 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T08:28:24.837000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "OPPO",
+   "handle": "oppo_bbp",
+   "asset": "F29 Pro 5G",
+   "asset_type": "HARDWARE",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T05:42:27.182000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Coupang",
+   "handle": "coupang",
+   "asset": "Rocket Pay (Android)",
+   "asset_type": "GOOGLE_PLAY_APP_ID",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T05:42:27.182000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Coupang",
+   "handle": "coupang",
+   "asset": "Rocket Pay (iOS)",
+   "asset_type": "APPLE_STORE_APP_ID",
+   "bounty": true
+  },
+  {
+   "date": "2026-12-22T02:52:49+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "Here Technologies",
@@ -111,11 +1379,41 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-21T07:27:28+00:00",
+   "date": "2026-12-21T17:30:48.310000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Mars",
+   "handle": "mars",
+   "asset": "*.marschina.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-21T17:04:04.957000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "TransUnion LLC",
+   "handle": "transunion",
+   "asset": "iovation.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-21T16:38:02.041000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "TransUnion LLC",
+   "handle": "transunion",
+   "asset": "dv.transunion.co.uk",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-12-21T16:27:32+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Ivo: AI VDP",
-   "handle": "ivoai/ivovulnerabilitydisclosureprogram",
+   "program": "Axel Springer National Media & Tech",
+   "handle": "axelspringerse/nmt",
    "asset": null,
    "asset_type": null
   },
@@ -3270,16 +4568,6 @@
    "bounty": true
   },
   {
-   "date": "2026-11-09T16:58:43.870000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Mars",
-   "handle": "mars",
-   "asset": "marschina.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
    "date": "2026-11-06T20:27:41.440000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -3288,16 +4576,6 @@
    "asset": "https://github.com/aws/s2n-quic",
    "asset_type": "SOURCE_CODE",
    "bounty": false
-  },
-  {
-   "date": "2026-11-06T19:17:51.433000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "FanDuel",
-   "handle": "fanduel",
-   "asset": "FanDuel Customer Support Sites",
-   "asset_type": "OTHER",
-   "bounty": true
   },
   {
    "date": "2026-11-06T16:46:32.845000+00:00",
@@ -4688,1306 +5966,6 @@
    "asset": "https://aoa-ws.earlywarning.com/aoainquiryservice/services/aoainquiryservice",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-10-21T19:06:24.686000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Early Warning",
-   "handle": "early_warning",
-   "asset": "accountinfodirect-snd.earlywarning.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-21T19:06:05.040000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Early Warning",
-   "handle": "early_warning",
-   "asset": "accountinfodirect.earlywarning.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-21T19:03:57.874000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Early Warning",
-   "handle": "early_warning",
-   "asset": "https://accountinfo.earlywarning.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-21T07:42:10.391000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MoonPay ",
-   "handle": "moonpay",
-   "asset": "*.dflow.net",
-   "asset_type": "WILDCARD",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-20T15:16:42.198000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Vercel",
-   "handle": "vercel",
-   "asset": "https://github.com/sveltejs/kit",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-20T08:45:42.411000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Banco Plata",
-   "handle": "banco_plata",
-   "asset": "prime.plata.co",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-20T08:33:45.158000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Banco Plata",
-   "handle": "banco_plata",
-   "asset": "plata.co",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-20T08:29:58.847000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Banco Plata",
-   "handle": "banco_plata",
-   "asset": "people.plata.team",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-19T15:27:50.172000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "TransUnion LLC",
-   "handle": "transunion",
-   "asset": "cibil.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-19T10:38:38.603000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Lovable VDP",
-   "handle": "lovable-vdp",
-   "asset": "lovable.net",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T19:20:29.834000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": "Haiku Class Models",
-   "asset_type": "AI_MODEL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T19:18:01.073000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": "Sonnet Class Models",
-   "asset_type": "AI_MODEL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T19:16:22.604000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": "Other Opus Class Models",
-   "asset_type": "AI_MODEL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T19:15:08.305000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": "Opus 5.5",
-   "asset_type": "AI_MODEL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T19:12:06.326000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Anthropic Model Safety",
-   "handle": "anthropic-model-safety",
-   "asset": "AI Model: Haiku, Sonnet Class Models",
-   "asset_type": "OTHER",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T17:16:08.738000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MercadoLibre",
-   "handle": "mercadolibre",
-   "asset": "fullbarhomologa.modoblackfullbar.com.br",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T17:11:01.552000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MercadoLibre",
-   "handle": "mercadolibre",
-   "asset": "*.modoblack.mercadolivre.com.br",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T17:08:40.270000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MercadoLibre",
-   "handle": "mercadolibre",
-   "asset": "mercadolivreexperience.mercadolivre.com.br",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T15:59:12.167000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "*uat.marriott.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T15:58:36.996000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "uat.marriott.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T13:41:05.414000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Hack The Box",
-   "handle": "hack_the_box",
-   "asset": "https://range.hackthebox.ai/",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T13:40:33.501000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Hack The Box",
-   "handle": "hack_the_box",
-   "asset": "https://profile.hackthebox.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T08:47:43.683000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "PayPal",
-   "handle": "paypal",
-   "asset": "Account restrictions and control bypasses - campaign",
-   "asset_type": "OTHER",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-16T08:45:17.393000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "PayPal",
-   "handle": "paypal",
-   "asset": "Account restrictions and control bypass campaign",
-   "asset_type": "OTHER",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:58:40.913000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/B2RFzpckwjtHXHMrPMKarg6Cj6xkSdT6mru4gJiJE87L",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:57:52.040000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/sxzuA7TuRvjVbrXkJUgrYq2hfjVf3RFd8WFaSxt2rYm",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:56:44.668000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/GWvQinGBRa7ZUzhXY23MrLjdsx3KfRGxH8yXURBwrz1R",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:47:41.249000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "1wtoken.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:47:06.542000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "1wintoken.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T21:47:35.576000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "AWS VDP",
-   "handle": "aws_vdp",
-   "asset": "https://github.com/deepjavalibrary/*",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-13T21:36:40.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "1console.twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T18:41:41.928000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Notion Labs, Inc.",
-   "handle": "notion",
-   "asset": "Notion MCP",
-   "asset_type": "OTHER",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "blog.twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "console.twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "help.twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "tsock.us1.twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "twilio.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "https://stytch.com/blog",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "https://stytch.com/dashboard",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "client.dev",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "connectedapps.dev",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "isagent.dev",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "smtp.sendgrid.net",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "com.authy.authy",
-   "asset_type": "GOOGLE_PLAY_APP_ID",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "com.authy",
-   "asset_type": "APPLE_STORE_APP_ID",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "accounts.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "api.authy.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "api.segmentapis.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "api.sendgrid.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "assistants.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "bulkexports.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "content.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "conversations.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "events.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "flex-api.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "frontline-api.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "iam.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "insights.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "intelligence.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "knowledge.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "lookups.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "management.stytch.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "marketplace.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "memory.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "messaging.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "monitor.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "notify.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "numbers.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "oauth.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "platform.segmentapis.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "preview.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "pricing.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "profile.segment.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "proxy.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "routes.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "serverless.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "studio.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "sync.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "taskrouter.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "telemetry.stytch.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "test.stytch.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "trunking.twilio.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "github.com/stytchauth/samlshield",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T17:12:07.868000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "https://github.com/stytchauth",
-   "asset_type": "SOURCE_CODE",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-13T16:40:26.291000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Twilio",
-   "handle": "twilio",
-   "asset": "api.stytch.com",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-12T16:40:22.775000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "TransUnion LLC",
-   "handle": "transunion",
-   "asset": "sipas-prod-br.ccid.neustar.biz",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T16:32:40.784000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "TransUnion LLC",
-   "handle": "transunion",
-   "asset": "nim-api.trucontact.us.transunion.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T13:41:14.266000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Autodesk",
-   "handle": "autodesk",
-   "asset": "*.",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:54:10.701000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://*.ifec-ground.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:44:26.011000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/customer-care-api/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:36:19.925000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/customer/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:36:01.154000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/c/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:34:26.438000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "api.finnair.com/c/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T08:34:01.098000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "api.finnair.com/d/customer/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-12T07:45:20.399000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "GitHub (FinnairOyj)",
-   "asset_type": "OTHER",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-09T23:09:23.421000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/bitwarden/sdk-internal",
-   "asset_type": "SOURCE_CODE",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-09T23:08:50.227000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/bitwarden/ios",
-   "asset_type": "SOURCE_CODE",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-09T23:08:17.392000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/bitwarden/android",
-   "asset_type": "SOURCE_CODE",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-09T15:21:23.595000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/bitwarden/clients",
-   "asset_type": "SOURCE_CODE",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-08T14:36:28.248000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Visa",
-   "handle": "visa",
-   "asset": "https://ebctest.cybersource.com/varm",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-07T19:10:05.208000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Bitwarden",
-   "handle": "bitwarden",
-   "asset": "https://github.com/bitwarden/server",
-   "asset_type": "SOURCE_CODE",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T15:52:51.919000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Verisk VDP",
-   "handle": "verisk_vdp",
-   "asset": "*.iso.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T15:52:51.919000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Verisk VDP",
-   "handle": "verisk_vdp",
-   "asset": "*.verisk.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T14:07:12.890000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "d-you App & German EUDI Wallet Ecosystem",
-   "handle": "common_codes",
-   "asset": "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists",
-   "asset_type": "API",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-05T10:18:46.787000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://*-preprod.finnair.com/",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:18:20.918000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.finnairshop.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:17:03.914000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "paywithpoints.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:13:23.647000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "157.200.0.0/16",
-   "asset_type": "CIDR",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:13:11.996000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.dev.app.finnair.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:12:57.711000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.preprod.app.finnair.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:12:41.296000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.cloud.finnair.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:11:36.407000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "*.prod.app.finnair.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:11:00.391000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://*-dev.finnair.com/",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:10:37.579000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://*.finnair.com/",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:10:16.417000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:09:29.294000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "www.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:08:49.464000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "preauth.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:08:34.449000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "finnairshop.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:07:57.041000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/fcom/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:07:11.274000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "pay.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:06:34.601000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/payments/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:05:57.077000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/loyalty-service/ *",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:05:41.873000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/mobileapp/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:05:24.582000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api-dev.finnair.com/d/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:04:59.150000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api-preprod.finnair.com/d/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:04:27.314000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "https://api.finnair.com/d/mobileapp-services/*",
-   "asset_type": "API",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:04:12.753000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "933867978",
-   "asset_type": "APPLE_STORE_APP_ID",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:03:57.855000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "com.finnair",
-   "asset_type": "GOOGLE_PLAY_APP_ID",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:01:53.096000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "cargo.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-05T10:01:32.074000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Finnair Vulnerability Disclosure",
-   "handle": "finnair_vdp",
-   "asset": "fast.finnair.com",
-   "asset_type": "URL",
-   "bounty": false
   }
  ]
 }
