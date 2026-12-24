@@ -1,27 +1,55 @@
 {
- "generated_at": "2026-12-23T13:37:49.824400+00:00",
+ "generated_at": "2026-12-24T13:43:13.310929+00:00",
  "changes": [
   {
-   "date": "2026-12-23T13:37:49.824400+00:00",
+   "date": "2026-12-24T13:43:13.310929+00:00",
+   "type": "scope_added",
+   "platform": "yeswehack",
+   "program": "VFS Global Bug Bounty Program",
+   "handle": "vfs-global-bug-bounty-program",
+   "asset": "https://www.qatarvisacenter.com/",
+   "asset_type": null,
+   "bounty": true
+  },
+  {
+   "date": "2026-12-24T13:43:13.310929+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Allekabels",
-   "handle": "rpip/allekabels",
+   "program": "Kinepolis Group",
+   "handle": "kinepolis/website",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-23T13:37:49.824400+00:00",
+   "date": "2026-12-24T13:43:13.310929+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Uphold",
-   "handle": "Uphold/upholdcom",
+   "program": "Skoda Auto Bug Bounty Program",
+   "handle": "skodaauto/skodaautoprivatebugbountyprogram",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-23T13:37:49.824400+00:00",
+   "date": "2026-12-24T13:43:13.310929+00:00",
    "type": "new_program",
+   "platform": "intigriti",
+   "program": "NVIDIA Public Bug Bounty",
+   "handle": "nvidia/nvidiapublicbugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-24T12:38:59+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Allegro",
+   "handle": "allegro/allegrobugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-24T12:38:59+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Monzo Public Bug Bounty Program",
    "handle": "monzobank/monzopublicbugbountyprogram",
@@ -29,31 +57,50 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-23T12:15:05+00:00",
+   "date": "2026-12-24T09:24:46+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "TrueLayer",
-   "handle": "truelayer/truelayer",
+   "program": "Tomorrowland",
+   "handle": "tomorrowland/tomorrowland",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-23T11:22:16+00:00",
+   "date": "2026-12-24T09:24:30+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Lansweeper Bug Bounty Program",
-   "handle": "lansweeper/lansweeper1",
+   "program": "Personio",
+   "handle": "personio/personio",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-23T11:14:16+00:00",
+   "date": "2026-12-23T23:29:12+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Allegro",
-   "handle": "allegro/allegrobugbounty",
+   "program": "Dstny",
+   "handle": "dstny/dstnybugbounty",
    "asset": null,
    "asset_type": null
+  },
+  {
+   "date": "2026-12-23T22:01:41+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Arm",
+   "handle": "arm/arm",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-23T20:05:22.043000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Ping Identity",
+   "handle": "pingidentity",
+   "asset": "Ping Identity Docker Images",
+   "asset_type": "OTHER",
+   "bounty": true
   },
   {
    "date": "2026-12-23T01:24:22.728000+00:00",
@@ -74,60 +121,6 @@
    "asset": "rocket.coupangpay.com",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-12-22T16:43:55+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "CM.com",
-   "handle": "cmcom/cmcom",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-22T16:01:21+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "The Coca-Cola Company Vulnerability Disclosure Program",
-   "handle": "tccc/coca-cola",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-22T15:44:08+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Tomorrowland",
-   "handle": "tomorrowland/tomorrowland",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-22T15:06:11+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Intigriti Private",
-   "handle": "intigriti/intigritiprivate",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-22T15:03:19+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "intigriti",
-   "handle": "intigriti/intigriti",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-22T14:01:16+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-22T08:37:00.687000+00:00",
@@ -3070,15 +3063,6 @@
    "bounty": false
   },
   {
-   "date": "2026-11-23T09:41:56+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Hostinger Sprint Program (POV)",
-   "handle": "hostinger/hostingersprintprogrampov",
-   "asset": null,
-   "asset_type": null
-  },
-  {
    "date": "2026-11-20T20:54:27.199000+00:00",
    "type": "scope_added",
    "platform": "hackerone",
@@ -5986,6 +5970,26 @@
    "handle": "marriott",
    "asset": "*uat.marriott.com",
    "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T15:58:36.996000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Marriott Bug Bounty Program",
+   "handle": "marriott",
+   "asset": "uat.marriott.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T13:41:05.414000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Hack The Box",
+   "handle": "hack_the_box",
+   "asset": "https://range.hackthebox.ai/",
+   "asset_type": "URL",
    "bounty": false
   }
  ]
