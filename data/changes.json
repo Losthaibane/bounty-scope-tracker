@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-25T13:36:52.730671+00:00",
+ "generated_at": "2026-12-26T12:53:31.120485+00:00",
  "changes": [
   {
-   "date": "2026-12-24T19:12:54+00:00",
-   "type": "program_updated",
+   "date": "2026-12-26T12:53:31.120485+00:00",
+   "type": "new_program",
    "platform": "intigriti",
-   "program": "Hex Vulnerability Disclosure Program",
-   "handle": "hex/hex",
+   "program": "Dstny",
+   "handle": "dstny/dstnybugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-24T14:51:14+00:00",
-   "type": "program_updated",
+   "date": "2026-12-26T12:53:31.120485+00:00",
+   "type": "new_program",
    "platform": "intigriti",
-   "program": "CM.com",
-   "handle": "cmcom/cmcom",
+   "program": "Personio",
+   "handle": "personio/personio",
    "asset": null,
    "asset_type": null
   },
