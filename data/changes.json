@@ -1,9 +1,91 @@
 {
- "generated_at": "2026-12-27T13:04:01.304713+00:00",
+ "generated_at": "2026-12-28T16:26:12.570128+00:00",
  "changes": [
   {
-   "date": "2026-12-27T13:04:01.304713+00:00",
+   "date": "2026-12-28T16:26:12.570128+00:00",
    "type": "new_program",
+   "platform": "hackerone",
+   "program": "GoCD",
+   "handle": "gocd",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "scope_removed",
+   "platform": "yeswehack",
+   "program": "VFS Global Bug Bounty Program",
+   "handle": "vfs-global-bug-bounty-program",
+   "asset": "https://vc.tasheer.com/",
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "scope_added",
+   "platform": "yeswehack",
+   "program": "VFS Global Bug Bounty Program",
+   "handle": "vfs-global-bug-bounty-program",
+   "asset": "https://connect.tasheer.com",
+   "asset_type": null,
+   "bounty": true
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Fortnox Bug Bounty Program",
+   "handle": "fortnox/fortnox",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Doccle Bug Bounty program",
+   "handle": "doccle/doccle",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "My.sdworx.com",
+   "handle": "sdworx/myworkandme",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Here Technologies",
+   "handle": "heretechnologies/heretechnologies",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Dropbox Bug Bounty",
+   "handle": "dropbox/dropbox",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T16:26:12.570128+00:00",
+   "type": "new_program",
+   "platform": "intigriti",
+   "program": "Colruyt Group",
+   "handle": "colruyt/colruytgroupidcheck",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T11:33:08+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Tomorrowland",
    "handle": "tomorrowland/tomorrowland",
@@ -11,11 +93,38 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-27T11:07:18+00:00",
+   "date": "2026-12-28T11:01:55+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Aikido Security: Bug Bounty Program",
-   "handle": "aikido/aikido",
+   "program": "Citymesh Responsible Vulnerability Disclosure Program",
+   "handle": "citymesh/responsiblevulnerabilitydisclosureprogram",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T09:31:23+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Het Laatste Nieuws",
+   "handle": "dpgm/hetlaatstenieuws",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T09:30:40+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "DPG Media",
+   "handle": "dpgm/dpgmedia",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-28T04:45:38+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Toast VDP",
+   "handle": "toast/toastvdp",
    "asset": null,
    "asset_type": null
   },
@@ -5878,126 +5987,6 @@
    "asset": "*.modoblack.mercadolivre.com.br",
    "asset_type": "URL",
    "bounty": false
-  },
-  {
-   "date": "2026-10-16T17:08:40.270000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MercadoLibre",
-   "handle": "mercadolibre",
-   "asset": "mercadolivreexperience.mercadolivre.com.br",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T15:59:12.167000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "*uat.marriott.com",
-   "asset_type": "WILDCARD",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T15:58:36.996000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Marriott Bug Bounty Program",
-   "handle": "marriott",
-   "asset": "uat.marriott.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T13:41:05.414000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Hack The Box",
-   "handle": "hack_the_box",
-   "asset": "https://range.hackthebox.ai/",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T13:40:33.501000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "Hack The Box",
-   "handle": "hack_the_box",
-   "asset": "https://profile.hackthebox.com",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T08:47:43.683000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "PayPal",
-   "handle": "paypal",
-   "asset": "Account restrictions and control bypasses - campaign",
-   "asset_type": "OTHER",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-16T08:45:17.393000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "PayPal",
-   "handle": "paypal",
-   "asset": "Account restrictions and control bypass campaign",
-   "asset_type": "OTHER",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:58:40.913000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/B2RFzpckwjtHXHMrPMKarg6Cj6xkSdT6mru4gJiJE87L",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:57:52.040000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/sxzuA7TuRvjVbrXkJUgrYq2hfjVf3RFd8WFaSxt2rYm",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:56:44.668000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "https://solscan.io/account/GWvQinGBRa7ZUzhXY23MrLjdsx3KfRGxH8yXURBwrz1R",
-   "asset_type": "SMART_CONTRACT",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:47:41.249000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "1wtoken.com",
-   "asset_type": "URL",
-   "bounty": true
-  },
-  {
-   "date": "2026-10-15T09:47:06.542000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "1win",
-   "handle": "1win_com",
-   "asset": "1wintoken.com",
-   "asset_type": "URL",
-   "bounty": true
   }
  ]
 }
