@@ -1,108 +1,89 @@
 {
- "generated_at": "2026-12-28T16:26:12.570128+00:00",
+ "generated_at": "2026-12-29T14:54:57.860124+00:00",
  "changes": [
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "GoCD",
-   "handle": "gocd",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "scope_removed",
-   "platform": "yeswehack",
-   "program": "VFS Global Bug Bounty Program",
-   "handle": "vfs-global-bug-bounty-program",
-   "asset": "https://vc.tasheer.com/",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.loctite-lighting-dreams.be",
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
-   "type": "scope_added",
-   "platform": "yeswehack",
-   "program": "VFS Global Bug Bounty Program",
-   "handle": "vfs-global-bug-bounty-program",
-   "asset": "https://connect.tasheer.com",
-   "asset_type": null,
-   "bounty": true
-  },
-  {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Fortnox Bug Bounty Program",
-   "handle": "fortnox/fortnox",
+   "program": "Rivian Bug Bounty",
+   "handle": "rivian/rivianbugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Doccle Bug Bounty program",
-   "handle": "doccle/doccle",
+   "program": "Altera",
+   "handle": "altera/altera",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "My.sdworx.com",
-   "handle": "sdworx/myworkandme",
+   "program": "Lansweeper Bug Bounty Program",
+   "handle": "lansweeper/lansweeper1",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Here Technologies",
-   "handle": "heretechnologies/heretechnologies",
+   "program": "Allegro",
+   "handle": "allegro/allegrobugbounty",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
+   "date": "2026-12-29T14:54:57.860124+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Dropbox Bug Bounty",
-   "handle": "dropbox/dropbox",
+   "program": "Fing Bug Bounty Program",
+   "handle": "lansweeper/fing",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T16:26:12.570128+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Colruyt Group",
-   "handle": "colruyt/colruytgroupidcheck",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-28T11:33:08+00:00",
+   "date": "2026-12-29T14:25:19+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Tomorrowland",
-   "handle": "tomorrowland/tomorrowland",
+   "program": "RIPE NCC",
+   "handle": "ripencc/ripencc",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T11:01:55+00:00",
+   "date": "2026-12-29T13:07:55+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Citymesh Responsible Vulnerability Disclosure Program",
-   "handle": "citymesh/responsiblevulnerabilitydisclosureprogram",
+   "program": "Flywire Vulnerability Disclose Program",
+   "handle": "flywire/flywirevulnerabilitydiscloseprogram",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-28T09:31:23+00:00",
+   "date": "2026-12-29T12:59:26+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "VTM GO",
+   "handle": "dpgm/vtmgo",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-29T12:58:29+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "Het Laatste Nieuws",
@@ -111,7 +92,16 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-28T09:30:40+00:00",
+   "date": "2026-12-29T12:51:18+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Dstny",
+   "handle": "dstny/dstnybugbounty",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-29T11:26:36+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "DPG Media",
@@ -120,13 +110,32 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-28T04:45:38+00:00",
+   "date": "2026-12-29T10:59:32+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Toast VDP",
-   "handle": "toast/toastvdp",
+   "program": "My.sdworx.com",
+   "handle": "sdworx/myworkandme",
    "asset": null,
    "asset_type": null
+  },
+  {
+   "date": "2026-12-29T09:19:39+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Aikido Security: Bug Bounty Program",
+   "handle": "aikido/aikido",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-29T04:53:26.767000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Henkel",
+   "handle": "henkel_vdp",
+   "asset": "*.the-academyofhair.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
   },
   {
    "date": "2026-12-23T20:05:22.043000+00:00",
@@ -5975,16 +5984,6 @@
    "program": "MercadoLibre",
    "handle": "mercadolibre",
    "asset": "fullbarhomologa.modoblackfullbar.com.br",
-   "asset_type": "URL",
-   "bounty": false
-  },
-  {
-   "date": "2026-10-16T17:11:01.552000+00:00",
-   "type": "scope_added",
-   "platform": "hackerone",
-   "program": "MercadoLibre",
-   "handle": "mercadolibre",
-   "asset": "*.modoblack.mercadolivre.com.br",
    "asset_type": "URL",
    "bounty": false
   }
