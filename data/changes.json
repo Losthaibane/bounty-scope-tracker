@@ -1,63 +1,63 @@
 {
- "generated_at": "2026-12-30T14:10:08.044886+00:00",
+ "generated_at": "2026-12-31T14:23:23.943465+00:00",
  "changes": [
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
-   "type": "scope_removed",
+   "date": "2026-12-31T14:23:23.943465+00:00",
+   "type": "new_program",
    "platform": "hackerone",
-   "program": "AWS VDP",
-   "handle": "aws_vdp",
-   "asset": "AWS CloudWatch RUM",
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T14:10:08.044886+00:00",
-   "type": "new_program",
-   "platform": "yeswehack",
-   "program": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
-   "handle": "cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+   "program": "Publitas",
+   "handle": "publitas",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
+   "date": "2026-12-31T14:23:23.943465+00:00",
+   "type": "new_program",
+   "platform": "hackerone",
+   "program": "MariaDB",
+   "handle": "mariadb",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-31T14:23:23.943465+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Water-Link",
-   "handle": "waterlink/water-link",
+   "program": "Personio",
+   "handle": "personio/personio",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
+   "date": "2026-12-31T14:23:23.943465+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Here Technologies",
-   "handle": "heretechnologies/heretechnologies",
+   "program": "Algemeen Dagblad",
+   "handle": "dpgm/algemeendagblad",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
+   "date": "2026-12-31T14:23:23.943465+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Tomorrowland",
-   "handle": "tomorrowland/tomorrowland",
+   "program": "De Volkskrant",
+   "handle": "dpgm/devolkskrant",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
+   "date": "2026-12-31T14:23:23.943465+00:00",
    "type": "new_program",
    "platform": "intigriti",
-   "program": "Monzo Public Bug Bounty Program",
-   "handle": "monzobank/monzopublicbugbountyprogram",
+   "program": "Colruyt Group",
+   "handle": "colruyt/colruytgroupidcheck",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
-   "type": "new_program",
+   "date": "2026-12-31T13:55:21+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
    "program": "Posti Bug Bounty ",
    "handle": "posti/postibugbounty",
@@ -65,38 +65,56 @@
    "asset_type": null
   },
   {
-   "date": "2026-12-30T14:10:08.044886+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Dropbox Bug Bounty",
-   "handle": "dropbox/dropbox",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T13:04:26+00:00",
+   "date": "2026-12-31T10:02:52+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "RIPE NCC",
-   "handle": "ripencc/ripencc",
+   "program": "Atolls Vulnerability Disclosure Program (VDP)",
+   "handle": "atolls/atollsvdp",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T09:09:50+00:00",
+   "date": "2026-12-31T08:31:44+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Aikido Security: Bug Bounty Program",
-   "handle": "aikido/aikido",
+   "program": "Tomorrowland",
+   "handle": "tomorrowland/tomorrowland",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-30T04:12:22+00:00",
+   "date": "2026-12-30T22:50:31+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Toast VDP",
+   "handle": "toast/toastvdp",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-30T18:43:01+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Het Laatste Nieuws",
+   "handle": "dpgm/hetlaatstenieuws",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-30T17:38:36+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "Storebrand Responsible Disclosure",
    "handle": "spp-storebrand/storebrand-rd",
+   "asset": null,
+   "asset_type": null
+  },
+  {
+   "date": "2026-12-30T17:16:59+00:00",
+   "type": "program_updated",
+   "platform": "intigriti",
+   "program": "Aikido Security: Bug Bounty Program",
+   "handle": "aikido/aikido",
    "asset": null,
    "asset_type": null
   },
@@ -119,24 +137,6 @@
    "asset": "mcp.basecamp.com",
    "asset_type": "URL",
    "bounty": true
-  },
-  {
-   "date": "2026-12-29T18:22:10+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Capital.com",
-   "handle": "capitalcom/capitalcom",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-29T17:08:12+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Dropbox Vulnerability Disclosure Program ",
-   "handle": "dropbox/dropbox-vdp",
-   "asset": null,
-   "asset_type": null
   },
   {
    "date": "2026-12-29T04:53:26.767000+00:00",
