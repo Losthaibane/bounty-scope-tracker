@@ -1,120 +1,48 @@
 {
- "generated_at": "2026-12-31T14:23:23.943465+00:00",
+ "generated_at": "2027-01-01T14:52:26.746414+00:00",
  "changes": [
   {
-   "date": "2026-12-31T14:23:23.943465+00:00",
+   "date": "2027-01-01T14:52:26.746414+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "8x8",
+   "handle": "8x8-bounty",
+   "asset": "sso.8x8.com",
+   "asset_type": null
+  },
+  {
+   "date": "2027-01-01T14:52:26.746414+00:00",
+   "type": "scope_removed",
+   "platform": "hackerone",
+   "program": "8x8",
+   "handle": "8x8-bounty",
+   "asset": "vcc-*.8x8.com",
+   "asset_type": null
+  },
+  {
+   "date": "2027-01-01T14:52:26.746414+00:00",
    "type": "new_program",
    "platform": "hackerone",
-   "program": "Publitas",
-   "handle": "publitas",
+   "program": "Algolia",
+   "handle": "algolia",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-31T14:23:23.943465+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "MariaDB",
-   "handle": "mariadb",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T14:23:23.943465+00:00",
-   "type": "new_program",
+   "date": "2027-01-01T13:25:00+00:00",
+   "type": "program_updated",
    "platform": "intigriti",
-   "program": "Personio",
-   "handle": "personio/personio",
+   "program": "My.sdworx.com",
+   "handle": "sdworx/myworkandme",
    "asset": null,
    "asset_type": null
   },
   {
-   "date": "2026-12-31T14:23:23.943465+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Algemeen Dagblad",
-   "handle": "dpgm/algemeendagblad",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T14:23:23.943465+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "De Volkskrant",
-   "handle": "dpgm/devolkskrant",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T14:23:23.943465+00:00",
-   "type": "new_program",
-   "platform": "intigriti",
-   "program": "Colruyt Group",
-   "handle": "colruyt/colruytgroupidcheck",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T13:55:21+00:00",
+   "date": "2027-01-01T10:33:12+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "Posti Bug Bounty ",
    "handle": "posti/postibugbounty",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T10:02:52+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Atolls Vulnerability Disclosure Program (VDP)",
-   "handle": "atolls/atollsvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-31T08:31:44+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Tomorrowland",
-   "handle": "tomorrowland/tomorrowland",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T22:50:31+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Toast VDP",
-   "handle": "toast/toastvdp",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T18:43:01+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Het Laatste Nieuws",
-   "handle": "dpgm/hetlaatstenieuws",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T17:38:36+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Storebrand Responsible Disclosure",
-   "handle": "spp-storebrand/storebrand-rd",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2026-12-30T17:16:59+00:00",
-   "type": "program_updated",
-   "platform": "intigriti",
-   "program": "Aikido Security: Bug Bounty Program",
-   "handle": "aikido/aikido",
    "asset": null,
    "asset_type": null
   },
@@ -5987,6 +5915,86 @@
    "asset": "AI Model: Haiku, Sonnet Class Models",
    "asset_type": "OTHER",
    "bounty": false
+  },
+  {
+   "date": "2026-10-16T17:16:08.738000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "MercadoLibre",
+   "handle": "mercadolibre",
+   "asset": "fullbarhomologa.modoblackfullbar.com.br",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T17:11:01.552000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "MercadoLibre",
+   "handle": "mercadolibre",
+   "asset": "*.modoblack.mercadolivre.com.br",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T17:08:40.270000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "MercadoLibre",
+   "handle": "mercadolibre",
+   "asset": "mercadolivreexperience.mercadolivre.com.br",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T15:59:12.167000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Marriott Bug Bounty Program",
+   "handle": "marriott",
+   "asset": "*uat.marriott.com",
+   "asset_type": "WILDCARD",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T15:58:36.996000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Marriott Bug Bounty Program",
+   "handle": "marriott",
+   "asset": "uat.marriott.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T13:41:05.414000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Hack The Box",
+   "handle": "hack_the_box",
+   "asset": "https://range.hackthebox.ai/",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T13:40:33.501000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "Hack The Box",
+   "handle": "hack_the_box",
+   "asset": "https://profile.hackthebox.com",
+   "asset_type": "URL",
+   "bounty": false
+  },
+  {
+   "date": "2026-10-16T08:47:43.683000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "PayPal",
+   "handle": "paypal",
+   "asset": "Account restrictions and control bypasses - campaign",
+   "asset_type": "OTHER",
+   "bounty": true
   }
  ]
 }
