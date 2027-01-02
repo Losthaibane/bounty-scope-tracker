@@ -1,35 +1,8 @@
 {
- "generated_at": "2027-01-01T14:52:26.746414+00:00",
+ "generated_at": "2027-01-02T13:32:35.673024+00:00",
  "changes": [
   {
-   "date": "2027-01-01T14:52:26.746414+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "8x8",
-   "handle": "8x8-bounty",
-   "asset": "sso.8x8.com",
-   "asset_type": null
-  },
-  {
-   "date": "2027-01-01T14:52:26.746414+00:00",
-   "type": "scope_removed",
-   "platform": "hackerone",
-   "program": "8x8",
-   "handle": "8x8-bounty",
-   "asset": "vcc-*.8x8.com",
-   "asset_type": null
-  },
-  {
-   "date": "2027-01-01T14:52:26.746414+00:00",
-   "type": "new_program",
-   "platform": "hackerone",
-   "program": "Algolia",
-   "handle": "algolia",
-   "asset": null,
-   "asset_type": null
-  },
-  {
-   "date": "2027-01-01T13:25:00+00:00",
+   "date": "2027-01-02T08:43:26+00:00",
    "type": "program_updated",
    "platform": "intigriti",
    "program": "My.sdworx.com",
@@ -38,11 +11,11 @@
    "asset_type": null
   },
   {
-   "date": "2027-01-01T10:33:12+00:00",
+   "date": "2027-01-01T20:07:17+00:00",
    "type": "program_updated",
    "platform": "intigriti",
-   "program": "Posti Bug Bounty ",
-   "handle": "posti/postibugbounty",
+   "program": "Aikido Security: Bug Bounty Program",
+   "handle": "aikido/aikido",
    "asset": null,
    "asset_type": null
   },
@@ -5994,6 +5967,36 @@
    "handle": "paypal",
    "asset": "Account restrictions and control bypasses - campaign",
    "asset_type": "OTHER",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-16T08:45:17.393000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "PayPal",
+   "handle": "paypal",
+   "asset": "Account restrictions and control bypass campaign",
+   "asset_type": "OTHER",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-15T09:58:40.913000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "1win",
+   "handle": "1win_com",
+   "asset": "https://solscan.io/account/B2RFzpckwjtHXHMrPMKarg6Cj6xkSdT6mru4gJiJE87L",
+   "asset_type": "SMART_CONTRACT",
+   "bounty": true
+  },
+  {
+   "date": "2026-10-15T09:57:52.040000+00:00",
+   "type": "scope_added",
+   "platform": "hackerone",
+   "program": "1win",
+   "handle": "1win_com",
+   "asset": "https://solscan.io/account/sxzuA7TuRvjVbrXkJUgrYq2hfjVf3RFd8WFaSxt2rYm",
+   "asset_type": "SMART_CONTRACT",
    "bounty": true
   }
  ]
